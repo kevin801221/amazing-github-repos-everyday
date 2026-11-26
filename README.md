@@ -20,7 +20,7 @@
 </div>
 
 > [!IMPORTANT]
-> **資料整理日：2026-11-06。** 本清單整理自歷次 GitHub AI Agent 追蹤紀錄，已去除重複項目，並依用途重新編排。它是**編輯精選與選型指南**，不是 GitHub 官方 Trending 排行，也不宣稱列出的專案都在當日熱門榜。開源專案變動很快，請以連結中的官方 README、版本、授權與安全公告為準。為避免誤導，**不放入無法持續維護的即時 Star 數及成長率**。
+> **資料整理日：2026-11-26。** 本清單整理自歷次 GitHub AI Agent 追蹤紀錄，已去除重複項目，並依用途重新編排。它是**編輯精選與選型指南**，不是 GitHub 官方 Trending 排行，也不宣稱列出的專案都在當日熱門榜。開源專案變動很快，請以連結中的官方 README、版本、授權與安全公告為準。為避免誤導，**不放入無法持續維護的即時 Star 數及成長率**。
 
 ## ✨ 為什麼值得收藏？
 
@@ -47,6 +47,7 @@
   - [07. Enterprise Integration、Data 與 Infrastructure](#07-enterprise-integrationdata-與-infrastructure)
   - [08. AI 商業應用與多模態產品](#08-ai-商業應用與多模態產品)
   - [09. 學習資源與研究](#09-學習資源與研究)
+- [🎓 Advanced Agent Orchestration & Harness Engineering](#-advanced-agent-orchestration--harness-engineering)
 - [⚔️ 常見選型對決](#️-常見選型對決)
 - [🛠️ 從收藏到實作：五個 Project Blueprints](#️-從收藏到實作五個-project-blueprints)
 - [🗓️ 30 天學習路線](#️-30-天學習路線)
@@ -174,6 +175,13 @@
 | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 多角色 Agent 階層與工作規則 | 學習 Agent Team 組織設計 |
 | [RocketRide](https://github.com/rocketride-org/rocketride-server) | 視覺化 AI Pipeline 與可攜式工作流程 | Pipeline 設計、非工程師共同審查 |
 | [Parlant](https://github.com/emcie-co/parlant) | 對話式 Agent 的業務規則與客戶互動 | 客服、對話合規、規則化回應 |
+| [Temporal Agent Kit](https://github.com/temporal-community/temporal-agent-kit) 🧪 | Durable workflow、跨重啟恢復、Human Approval、Code Mode | Python/TS 長時間任務；API 實驗中，固定版本 |
+| [Raven](https://github.com/EverMind-AI/Raven) 🧪 | 異質 Agent DAG、動態重新規劃、Evolver、執行軌跡 | Meta-harness、研究與跨 Agent 分工；不等於耐久分散式佇列 |
+| [LoopX](https://github.com/loopx-project/loopx) 🧪 | 持久 Goal、Todo、Claim/Lease、Heartbeat、證據及人工決策 | 24/7 目標導向 Agent；部分整合仍實驗中 |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) 🧪 | 多 Harness、獨立驗收審查、人工簽核與 Plugin 治理 | 企業跨角色交付；Public Beta，不能視為已通過企業驗收 |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) | Durable Objects、子 Agent、排程、Code Mode、耐久 Workflows | TypeScript 事件驅動 Agent；評估 Cloudflare 平台依賴 |
+| [GitHub Agentic Workflows](https://github.com/github/gh-aw) | Markdown 工作流、事件觸發、Sandbox、受限 Safe Outputs | Agentic CI / 受控寫入；鎖定修補版本並保留傳統 CI 測試 |
+
 
 ### 02. Coding Agents 與開發工作台
 
@@ -188,6 +196,9 @@
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 聊天式本機 Agent 工作台 | 個人助理、Computer Use |
 | [OpenIDEA](https://github.com/l0ng-ai/openidea) | Rust 原生 IDE 與開發工具架構 | 研究 Native Tooling 與 IDE |
 | [Craft Anything](https://github.com/storytold/craft-anything) 🧪 | 研究既有軟體的可觀察行為並比較重建成果 | 具合法授權的舊系統翻新 |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Team 工作流、規劃、執行、驗證及修復 | Claude Code 協作流程；外掛非官方原生功能 |
+| [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | Codex Hooks、Agent Teams、HUD 與工作流程擴充 | Codex 多 Agent CLI 教學；依版本檢查實際功能 |
+
 
 ### 03. Skills、Prompt Workflow 與規格驅動開發
 
@@ -282,6 +293,45 @@
 | [MCP 官方文件](https://modelcontextprotocol.io/) | Tool / Context 協定與架構 | MCP Tool 開發者 |
 | [SWE-bench](https://www.swebench.com/) | 真實程式修復任務的評估方向 | Coding Agent 評估者 |
 | [LangGraph 官方文件](https://docs.langchain.com/oss/python/langgraph/overview) | Graph、Persistence、Human-in-the-loop | Python Agent 工程師 |
+
+---
+
+## 🎓 Advanced Agent Orchestration & Harness Engineering
+
+> 2026-11-26 查核：以下為進階實戰課程選型，並非官方排名或市場稀缺性調查。優先看可重現、可觀測、可恢復、可驗收的機制，而不是 Agent 數量。版本為本次查到的發布紀錄，不保證永遠最新。
+
+| 技術／框架 | 教學亮點 | 實戰驗收 | 風險／成熟度 |
+|---|---|---|---|
+| [Claude Code Dynamic Workflows](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) · [官方 Cookbook](https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows) | 模型生成 JavaScript 編排腳本，平行／分階段執行子 Agent、交叉查核 | 多文件獨立核查，保留結構化結果 | 官方已 GA；依方案及環境確認可用性 |
+| [Raven](https://github.com/EverMind-AI/Raven) · [Release](https://github.com/EverMind-AI/Raven/releases) | Meta-harness、異質 Agent、DAG Replanning、軌跡視覺化及候選改良評估 | 注入節點失敗後重新規劃，確認未完成工作不被重複派發 | 11/17 v0.2.8；前沿專案，DAG 不是耐久分散式佇列 |
+| [Temporal Agent Kit](https://github.com/temporal-community/temporal-agent-kit) · [Release](https://github.com/temporal-community/temporal-agent-kit/releases) | Durable Execution、Human Approval、Code Mode、typed composition | 停止 Worker 再重啟，從持久狀態恢復；外部副作用以冪等鍵去重 | 11/19 Python 0.12.1；已改名，API experimental |
+| [GitHub Agentic Workflows](https://github.com/github/gh-aw) · [Safe Outputs](https://github.github.com/gh-aw/reference/safe-outputs/) | 事件驅動 Markdown 工作流；Agent 產生結構化操作請求，受控 Job 驗證執行 | Issue → Agent 分析 → Draft PR → 人工核准；檢查未授權操作被拒 | 核心能力有官方文件，部分擴充仍實驗中 |
+| [LoopX](https://github.com/loopx-project/loopx) | 跨 Session 的 Goal、Heartbeat、Claim/Lease、Evidence、Quota | 任務中斷後恢復進度；限制重試次數、停止條件及總成本 | 2.0 於 10/20 公告；部分 Host/RSI 功能實驗中 |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) | 多 Harness 交付、驗收條件、獨立 AI Reviewer、人工簽核 | 一個 Harness 產出，另一個 Harness 查核，退回修正再由人員接受 | Public Beta；第三方 11/25 趨勢榜顯示近期成長，不等於正式部署能力 |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) · [Code Mode](https://developers.cloudflare.com/agents/concepts/tools/) | 有狀態子 Agent、事件驅動、排程、程式化工具編排 | 比較直接工具呼叫與 Code Mode 的成功率、延遲與成本 | TypeScript/Cloudflare 平台；隔離、權限及費用需驗證 |
+| [OpenAI 原生 Multi-agent](https://developers.openai.com/api/docs/guides/responses-multi-agent) | Responses API 由模型自行委派獨立子 Agent，再聚合成果 | 同一題用單 Agent／平行子 Agent 比較品質與成本 | Beta；模型及帳號相容性需確認 |
+| [Deep Agents](https://github.com/langchain-ai/deepagents) · [Release](https://github.com/langchain-ai/deepagents/releases) | Python 自建 Harness、規劃、Subagents、工具及 Context | 以可測試的工作流程實作核心 Agent，作為其他方案比較基準 | 11/26 已見 0.7.42 發布；固定測試版本 |
+
+### 六小時進階 Workshop：從 Email Agent 到可治理的自主工作系統
+
+教學以合成 Gmail／Outlook 郵件資料及 Mock Sender 為主，使用企業核准的環境；不接入真實客戶信件或預設自動寄信。先完成主流程，再選配前沿框架，不要求六小時內安裝全部工具。
+
+| 時間 | 實作模組 | 學習成果 |
+|---|---|---|
+| 00:00–00:40 | Orchestration 基準與 LangGraph | 建立分類、檢索、草稿、審核的有狀態流程 |
+| 00:40–01:30 | Claude Code Dynamic Workflows / Codex 子 Agent | 平行處理獨立郵件，結構化輸出；比較固定 Graph 與動態規劃 |
+| 01:30–02:20 | Raven 或跨 Harness 實驗 | 多 Agent 分工、重新規劃及 trace；若環境不相容改用預錄案例 |
+| 02:20–03:30 | Durable Execution | 使用 LangGraph 持久化或 Temporal Agent Kit 選配，模擬 worker crash；Outbox/冪等鍵與核准 |
+| 03:30–04:40 | Evaluator / Self-improvement Loop | 由獨立 Reviewer 查核，針對人工修改產生候選 Skill；離線回歸通過才升版 |
+| 04:40–06:00 | Event-driven Agent 與治理 | 模擬新信觸發、受限工具、人工核准、Audit、成本上限及結業驗收 |
+
+**實作架構（教學提案，非工具官方整合）**：Email Event → Queue → Orchestrator → Classification / Retrieval / Draft Agents → Independent Evaluation → Approval → Idempotent Outbox → Mock Sender → Trace / Feedback → Offline Eval → Versioned Skill Update。
+
+**建議驗收**：至少 20 封合成郵件；分開記錄分類正確率、引用正確性、草稿採納率、每項合格任務成本、P95 延遲；測試重啟及重試不重複寄送、未核准不得送出、無權限資料不得讀取。自我學習限於受控經驗與候選規則更新，不宣稱模型自動重新訓練。
+
+**SWOT**：S＝可展示真正的系統工程能力；W＝版本變動與環境整合成本；O＝企業 AI Agent 治理及長時間流程需求；T＝成本失控、Prompt Injection、重複副作用與資料外洩。
+
+**趨勢參考**：[GitHub Trending](https://github.com/trending) · [2026-11-26 AI Agents 趨勢快照](https://githubtrending.today/topic/ai-agents/) · [2026-11-25 Orchestration 趨勢快照](https://makerrelay.com/trending/topic/agent-orchestration)。第三方榜單僅作探索信號，不使用無法查核的即時 Star 增量。
 
 ---
 

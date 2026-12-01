@@ -20,7 +20,7 @@
 </div>
 
 > [!IMPORTANT]
-> **資料整理日：2026-11-26。** 本清單整理自歷次 GitHub AI Agent 追蹤紀錄，已去除重複項目，並依用途重新編排。它是**編輯精選與選型指南**，不是 GitHub 官方 Trending 排行，也不宣稱列出的專案都在當日熱門榜。開源專案變動很快，請以連結中的官方 README、版本、授權與安全公告為準。為避免誤導，**不放入無法持續維護的即時 Star 數及成長率**。
+> **資料整理日：2026-12-01。** 本清單整理自歷次 GitHub AI Agent 追蹤紀錄，已去除重複項目，並依用途重新編排。它是**編輯精選與選型指南**，不是 GitHub 官方 Trending 排行，也不宣稱列出的專案都在當日熱門榜。開源專案變動很快，請以連結中的官方 README、版本、授權與安全公告為準。為避免誤導，**不放入無法持續維護的即時 Star 數及成長率**。
 
 ## ✨ 為什麼值得收藏？
 
@@ -181,7 +181,8 @@
 | [SoduWork](https://github.com/mdiri-ai/SoduWork) 🧪 | 多 Harness、獨立驗收審查、人工簽核與 Plugin 治理 | 企業跨角色交付；Public Beta，不能視為已通過企業驗收 |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) | Durable Objects、子 Agent、排程、Code Mode、耐久 Workflows | TypeScript 事件驅動 Agent；評估 Cloudflare 平台依賴 |
 | [GitHub Agentic Workflows](https://github.com/github/gh-aw) | Markdown 工作流、事件觸發、Sandbox、受限 Safe Outputs | Agentic CI / 受控寫入；鎖定修補版本並保留傳統 CI 測試 |
-
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) ⭐ | 事件喚醒、CLI Agent 派工、人工決策、使用量追蹤 | Ambient Agent、背景任務；MIT，外部操作仍須獨立授權 |
+| [Pydantic AI / Harness](https://github.com/pydantic/pydantic-ai) ⭐ | 型別化 Agent、可組合 Capabilities、耐久子代理人、Code Mode、Eval | Python 自建 Harness；MIT，固定 SDK / Harness 版本並驗證安全修補 |
 
 ### 02. Coding Agents 與開發工作台
 
@@ -298,7 +299,7 @@
 
 ## 🎓 Advanced Agent Orchestration & Harness Engineering
 
-> 2026-11-26 查核：以下為進階實戰課程選型，並非官方排名或市場稀缺性調查。優先看可重現、可觀測、可恢復、可驗收的機制，而不是 Agent 數量。版本為本次查到的發布紀錄，不保證永遠最新。
+> 2026-12-01 查核更新（原始選型 2026-11-26）：以下為進階實戰課程選型，並非官方排名或市場稀缺性調查。優先看可重現、可觀測、可恢復、可驗收的機制，而不是 Agent 數量。版本為本次查到的發布紀錄，不保證永遠最新。
 
 | 技術／框架 | 教學亮點 | 實戰驗收 | 風險／成熟度 |
 |---|---|---|---|
@@ -310,7 +311,26 @@
 | [SoduWork](https://github.com/mdiri-ai/SoduWork) | 多 Harness 交付、驗收條件、獨立 AI Reviewer、人工簽核 | 一個 Harness 產出，另一個 Harness 查核，退回修正再由人員接受 | Public Beta；第三方 11/25 趨勢榜顯示近期成長，不等於正式部署能力 |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) · [Code Mode](https://developers.cloudflare.com/agents/concepts/tools/) | 有狀態子 Agent、事件驅動、排程、程式化工具編排 | 比較直接工具呼叫與 Code Mode 的成功率、延遲與成本 | TypeScript/Cloudflare 平台；隔離、權限及費用需驗證 |
 | [OpenAI 原生 Multi-agent](https://developers.openai.com/api/docs/guides/responses-multi-agent) | Responses API 由模型自行委派獨立子 Agent，再聚合成果 | 同一題用單 Agent／平行子 Agent 比較品質與成本 | Beta；模型及帳號相容性需確認 |
-| [Deep Agents](https://github.com/langchain-ai/deepagents) · [Release](https://github.com/langchain-ai/deepagents/releases) | Python 自建 Harness、規劃、Subagents、工具及 Context | 以可測試的工作流程實作核心 Agent，作為其他方案比較基準 | 11/26 已見 0.7.42 發布；固定測試版本 |
+| [Deep Agents](https://github.com/langchain-ai/deepagents) · [Release](https://github.com/langchain-ai/deepagents/releases) | Python 自建 Harness、規劃、Subagents、工具及 Context | 以可測試的工作流程實作核心 Agent，作為其他方案比較基準 | 11/28 發布 0.7.43（檔案權限規則與 Markdown 記憶修正）；固定測試版本 |
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) · [Release](https://github.com/KKKKhazix/agent-autoloop/releases) | 背景事件喚醒、CLI 派工、結束進程等待人工決策、跨輪次成本觀測 | 用合成郵件事件啟動 Codex，等待核准時退出，回覆後接續；檢查 wakeups 與重試 | 12/01 v1.11.1；MIT；v1.11.0 放寬部分交付審查，不能當作正式環境品質關卡 |
+| [Pydantic AI Harness](https://github.com/pydantic/pydantic-ai) · [Subagents](https://pydantic.dev/docs/ai/harness/subagents/) · [Durable Execution](https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/) | Typed Capabilities、可組合 Harness、動態子 Agent、耐久委派及 Eval | 用同一份 Pydantic schema 比較同步委派與 Temporal/DBOS child workflow；驗證中斷恢復、錯誤型別與副作用 | MIT；耐久子 Agent 自 11 月中已有發布紀錄，12/01 查到持續維護；不要把所有功能視為本週首發 |
+
+### 2026-12-01：Ambient Agent 與可組合 Harness
+
+**課程差異化優先順序（編輯判斷，非市場稀缺性統計）**：Agent Autoloop（事件喚醒與低閒置模型成本）→ Pydantic AI Harness（Python 自建、型別化、耐久子代理人）→ Raven / Dynamic Workflows（跨 Harness 與動態規劃）。三者可互補，但不是原生一鍵整合。
+
+**新興產品架構觀察（先審查授權，不納入無限制開源實作清單）**：
+
+| 產品 | 值得研究的設計 | 授權／限制 |
+|---|---|---|
+| [CompanyOS](https://github.com/kortix-ai/CompanyOS) | Company-as-Code：Git 版控 Agents、Skills、Memory、Connectors，事件觸發、獨立執行環境及人工核准變更 | 根目錄 Elastic License 2.0；非 OSI 開源授權，限制部分代管服務，需審查付費課程及部署用途 |
+| [Linger](https://github.com/simplexai-labs/linger) | 主動助理、定期知識整理及從回饋更新規則（不重新訓練模型） | 修改版 Apache 2.0，含商業授權條件；作者效能宣稱未獨立驗證 |
+| [OpenBot](https://github.com/nightly-labs/openbot) | ACP 異質 Agent、獨立工作區、持久佇列及 Agent 間訊息 | PolyForm Noncommercial 1.0.0；付費課程實作前須確認授權；README 指出高權限、無逐次核准，不建議直接在工作電腦執行 |
+
+**加值實驗：Event-driven Email Agent**：使用合成信件與 Mock Sender，示範事件 → 分類 → 草稿 → 持久核准請求 → 退出執行 → 核准事件 → 恢復 → 冪等 Outbox → 模擬寄信。測量等待期間模型呼叫次數、喚醒原因、任務成功率及重複寄送次數。核准狀態、收件人與內容須由外部確定性規則檢查；不得依賴 Agent 自述。對於真實郵件需使用核准的連接器與最小權限。
+
+**近期趨勢來源**：[12/01 AI Agents 榜單快照](https://githubtrending.today/topic/ai-agents/) · [11/27 Agent 工具調查](https://www.anchorterminal.com/blog/github-trending-agent-tools-december-2026) · [11/29 Orchestration 熱度](https://github.locker/topics/agent-orchestration)。榜單僅作探索訊號，無法等同逐小時精確 Star 增量。上述 Repo 已查閱官方 README、授權及 12/01 的提交紀錄，尚未安裝實測。
+
 
 ### 六小時進階 Workshop：從 Email Agent 到可治理的自主工作系統
 

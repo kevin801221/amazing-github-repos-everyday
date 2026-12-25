@@ -77,7 +77,7 @@
 | 2026-12-22 | 2026-12-22 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 129,000 | 前端設計詞彙技能與 63 條無需 LLM 的反 AI 味偵測規則，支援 Live 預覽疊層。 |
 | 2026-12-22 | 2026-12-22 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 89,300 | Cloudflare 開源六階段白盒安全稽核技能，採獨立 Verifier 對抗式驗證降誤報。 |
 | 2026-12-21 | 2026-12-21 | [Tracer-Cloud/opensre](https://github.com/tracer-cloud/opensre) | 18,400 | 開源 AI SRE 代理，整合 60+ 雲端與可觀測性服務做 CI/CD 故障與線上事件排查。 |
-| 2026-12-21 | 2026-12-21 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 82,800 | 出版級 HTML + SVG 圖表設計技能，內建 Playwright／Pillow 視覺檢查與圖檔匯出。 |
+| 2026-12-21 | 2026-12-25 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83,900 | 出版級 HTML + SVG 圖表設計技能，內建 Playwright／Pillow 視覺檢查與圖檔匯出。 |
 | 2026-12-21 | 2026-12-21 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 56,600 | 原生 Rust 瀏覽器自動化 CLI，透過 `@e1` 無障礙樹參照與 MCP 操控多款瀏覽器。 |
 | 2026-12-21 | 2026-12-21 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 55,800 | 原 `block/goose`；後端無關、CLI＋桌面雙模式的 MCP／ACP 本地可擴充代理。 |
 | 2026-12-21 | 2026-12-21 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/openspec) | 77,500 | 輕量級 Brownfield 規格驅動開發工具，支援 Delta 變更模型與 30+ 種代理 Skills。 |

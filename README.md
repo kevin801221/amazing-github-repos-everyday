@@ -1,229 +1,576 @@
 <div align="center">
 
-# 🔥 Amazing GitHub Repos Everyday
+# 🚀 Awesome AI Agent Engineering
 
-### 每天 5 分鐘，追蹤正在爆紅的 AI / LLM / Agent 開源專案
+### 從「收藏熱門 Repo」到「打造能正式交付的 AI Agent 系統」
 
-[![Daily Update](https://img.shields.io/badge/更新頻率-每日-brightgreen?style=for-the-badge)](./ai-repos-2026-12-25.md)
-[![Focus](https://img.shields.io/badge/聚焦-AI%20%2F%20LLM%20%2F%20Agent-blue?style=for-the-badge)](https://github.com/topics/ai)
-[![Latest](https://img.shields.io/badge/最新報告-2026--12--25-orange?style=for-the-badge)](./ai-repos-2026-12-25.md)
+**A curated, practical, Traditional Chinese guide to AI Agents, Coding Agents, Skills, MCP, RAG, Computer Use, Evaluation & Enterprise AI.**
 
-**跨日去重整理：同一個 GitHub repo 只在主索引保留一次，完整日報仍保留原始排序。**
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Language](https://img.shields.io/badge/Language-繁體中文-0f766e)](#)
+[![Focus](https://img.shields.io/badge/Focus-Engineering%20%26%20Production-2563eb)](#)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-f59e0b)](#貢獻指南)
 
-[🔥 近三日必看](#-近三日必看) · [⭐ 推薦研究](#-推薦研究) · [📌 去重總索引](#-去重總索引) · [📅 歷史報告](#-歷史報告) · [🧭 趨勢雷達](#-趨勢雷達)
+[🆕 2026-12 精選特輯](./ai-repos-2026-12-25.md) · [📜 舊版首頁與歷史索引](./README_ARCHIVE_2026-07-26.md) · [📁 每日追蹤歷史檔案](./)
+
+**不是另一份只有連結的 Awesome List。** 這份指南回答三個問題：**這工具解決什麼問題？什麼時候該用？如何驗證真的有用？**
+
+[⚡ 先看精選](#-編輯精選從這裡開始) · [🧭 選型指南](#-30-秒選型指南) · [🗺️ 技術地圖](#-ai-agent-技術地圖) · [📚 Repo 全索引](#-repo-全索引) · [🛠️ 實戰專案](#-從收藏到實作五個-project-blueprints) · [🤝 貢獻](#-貢獻指南)
 
 </div>
 
----
+> [!IMPORTANT]
+> **資料整理日：2026-12-01。** 本清單整理自歷次 GitHub AI Agent 追蹤紀錄，已去除重複項目，並依用途重新編排。它是**編輯精選與選型指南**，不是 GitHub 官方 Trending 排行，也不宣稱列出的專案都在當日熱門榜。開源專案變動很快，請以連結中的官方 README、版本、授權與安全公告為準。為避免誤導，**不放入無法持續維護的即時 Star 數及成長率**。
 
-## 🔥 近三日必看
+## ✨ 為什麼值得收藏？
 
-> 不想翻完整榜單？先從你最有感的題目點進去。
-
-| 日期 | 最值得點開的主題 | 一句話亮點 | 完整文章 |
-|:---:|:---|:---|:---:|
-| **12-25** | **12 月精選 51 個熱門 AI Agent 專案特輯** | 彙整 12/14–12/25 每五小時追蹤成果：多代理控制平面、仿生記憶與 Agent Skills 爆發。 | [看 12 月特輯 →](./ai-repos-2026-12-25.md) |
-| **07-26** | **AI 手寫畫布一天暴增 280 星** | penecho 持續加速；聊天框之外的人機協作，正成為最有話題的新方向。 | [看今日速報 →](./ai-repos-2026-07-26.md) |
-| **07-25** | **11 天突破 1,300 星的 AI 手寫畫布** | penecho 證明聊天框不是唯一答案；open-kritt 也把多 Agent 帶進漏洞搜尋。 | [看成長故事 →](./ai-repos-2026-07-25.md) |
-
----
-
-## ⭐ 推薦研究
-
-> 以下依可落地性、技術延展性與學習價值排序；不是依 star 數量排名。
-
-| 優先度 | Repo | 適合研究的情境 | 推薦原因 |
-|:---:|:---|:---|:---|
-| 1 | [modiqo/skillspec](https://github.com/modiqo/skillspec) | 想把 Agent skills 導入團隊或產品 | 它把 skills 從提示詞集合提升為可規格化、可測試、可驗證的工程資產，直接處理可維護性與風險診斷。 |
-| 2 | [Sahir619/fable-method](https://github.com/Sahir619/fable-method) | 想建立可重複使用的 Agent 工作流程 | 將 think／act 流程與評測綁在一起，重點是讓流程能跨模型複用並持續驗證，而不只是追逐單一模型。 |
-| 3 | [deer-flow/llm-space](https://github.com/deer-flow/llm-space) | 正在開發或除錯 Agent | 能檢視 harness 的執行步驟、重播失敗案例與評估效能；這正是 Agent 從 demo 走向可靠系統時最需要的能力。 |
-| 4 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 想研究 coding agent 的長期記憶 | 把 codebase 索引為可持久查詢的知識，適合拆解 MCP、程式碼檢索與 context 管理的架構取捨。 |
-| 5 | [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 想建立 Agent 安全測試能力 | 多代理紅隊演練提供具體的攻擊面與測試流程，可用來設計自己的安全評估；應只在隔離、授權環境研究。 |
-| 6 | [HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | 想做多模態產品或影片理解 | 將場景切分、去重影格與逐字稿結合，提供比單純丟影片給模型更可控的本地分析管線。 |
-| 7 | [William-Lu-stack/Flawless](https://github.com/William-Lu-stack/Flawless) | 維運 Kubernetes 或雲端平台 | 把 AI Agent 用在 SRE／AgenticOps；若你的工作重心是基礎設施，這個項目的優先度可提升到前 3。 |
-
-### 一般情況的股市研究首選
-
-| 推薦 | Repo | 為什麼適合一般情況 | 使用前要知道 |
-|:---:|:---|:---|:---|
-| **首選** | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 支援台股、A 股、港股、美股、日股、韓股與 ETF；整合多市場資料、新聞、報告與自動推送，並提供 GitHub Actions 的低門檻定時部署，適合先建立自己的自選股研究與每日復盤流程。 | 需要設定 LLM 與資料來源；免費資料源可能受限流或波動影響。所有分析、評分與回測都只適合輔助研究，不構成買賣建議，仍需自行驗證資料與風險。 |
-
-> 若只研究 A 股、且需要更深入的選股、監控與回測，再看 [shy3130/tickflow-stock-panel](https://github.com/shy3130/tickflow-stock-panel)；它更偏量化工作台，設定與使用門檻也較高。
+- **按問題找工具**：從「我要做多 Agent」、「我要讓 Agent 操作網頁」到「如何防止越權」，皆可直接找到候選方案。
+- **區分工具層次**：Framework、Harness、Runtime、Orchestrator、Skill、MCP、Memory、Evaluation，不再混為一談。
+- **關注正式部署**：權限、審核、追蹤、隔離、成本、可靠性與 ROI，不只看 Demo。
+- **提供實戰專案**：給出架構組合、測試方法及驗收指標，而不是只說「值得學習」。
+- **繁體中文、保留英文專有名詞**：適合台灣工程師、AI 架構師、顧問與技術 PM。
 
 ---
 
-## 📌 去重總索引
+## 📑 目錄
 
-> 更新至：**2026-12-25** · 已整合 **21 份報告** · 共 **92 個不重複 repo**<br>
-> 星數採各 repo 在報告中最後一次出現的觀測值；「首次收錄」代表第一次進入本專案日報的日期。
-
-| 首次收錄 | 最後觀測 | Repo | ⭐ 最新觀測 | 一句話看懂 |
-|:---|:---|:---|---:|:---|
-| 2026-12-25 | 2026-12-25 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 111,000 | 桌機＋手機遠端控制 Claude Code／Codex，支援每對話獨立 Git Worktree 與 MCP。 |
-| 2026-12-25 | 2026-12-25 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 26,900 | 12/11 GitHub Trending 總榜第 1 名；串接 LINE、Slack、Discord、Dify、n8n 與 MCP。 |
-| 2026-12-17 | 2026-12-25 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,800 | AI Agent 網頁知識基礎設施，支援 Firecrawl Local、Alexandria 與官方 MCP Server。 |
-| 2026-12-18 | 2026-12-24 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 124,051 | 開源 AI 代理團隊管理平台：組織圖、原子化任務簽出、預算上限與 Skill Studio。 |
-| 2026-12-20 | 2026-12-24 | [obra/superpowers](https://github.com/obra/superpowers) | 335,000 | 14 項可組合開發技能框架，涵蓋規劃、Git Worktree、強制 TDD 與子代理審查。 |
-| 2026-12-24 | 2026-12-24 | [VoltAgent/awesome-design-md](https://github.com/voltagent/awesome-design-md) | 144,000 | 73+ 個真實品牌 `DESIGN.md` 設計系統深度解析，放進專案即可讓代理對齊 UI 風格。 |
-| 2026-12-24 | 2026-12-24 | [mattpocock/skills](https://github.com/mattpocock/skills) | 356,100 | GitHub Agent Skills 總榜第 1 名；以 `grill`、`CONTEXT.md` 與 TDD 對抗 Vibe Coding。 |
-| 2026-12-24 | 2026-12-24 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 14,800 | ICM 資料夾即代理架構技能，用編號目錄、`CONTEXT.md` 與 `check.md` 取代編排碼。 |
-| 2026-12-23 | 2026-12-23 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 75,900 | 四層仿生記憶架構（World facts／Experiences／Observations／Mental models），MCP 原生。 |
-| 2026-12-23 | 2026-12-23 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 40,300 | 85 項技能與 681 個公開漏洞模式，支援 Burp Suite MCP 的授權紅隊與漏洞研究包。 |
-| 2026-12-23 | 2026-12-23 | [cursor/plugins](https://github.com/cursor/plugins) | 27,000 | Cursor 官方外掛規格與集合倉庫，統一封裝 Skills、Agents、Rules 與 Hooks。 |
-| 2026-12-23 | 2026-12-23 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 44,700 | `npx skills` 開放技能套件管理器，支援 75+ 款代理、`skills-lock.json` SHA-256 驗證。 |
-| 2026-12-22 | 2026-12-22 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 20,200 | 開源本機 AI 影片智慧切片桌面應用，提供 MCP Server 與 CLI 共用剪輯管線。 |
-| 2026-12-22 | 2026-12-22 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 30,200 | Google Labs 開源的 `DESIGN.md` 視覺合約規範，含 YAML Tokens、Linter 與 DTCG 匯出。 |
-| 2026-12-22 | 2026-12-22 | [anthropics/skills](https://github.com/anthropics/skills) | 206,000 | Anthropic 官方 Agent Skills 參考庫，定義跨平台通用的 `SKILL.md` 格式與範本。 |
-| 2026-12-22 | 2026-12-22 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 129,000 | 前端設計詞彙技能與 63 條無需 LLM 的反 AI 味偵測規則，支援 Live 預覽疊層。 |
-| 2026-12-22 | 2026-12-22 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 89,300 | Cloudflare 開源六階段白盒安全稽核技能，採獨立 Verifier 對抗式驗證降誤報。 |
-| 2026-12-21 | 2026-12-21 | [Tracer-Cloud/opensre](https://github.com/tracer-cloud/opensre) | 18,400 | 開源 AI SRE 代理，整合 60+ 雲端與可觀測性服務做 CI/CD 故障與線上事件排查。 |
-| 2026-12-21 | 2026-12-21 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 82,800 | 出版級 HTML + SVG 圖表設計技能，內建 Playwright／Pillow 視覺檢查與圖檔匯出。 |
-| 2026-12-21 | 2026-12-21 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 56,600 | 原生 Rust 瀏覽器自動化 CLI，透過 `@e1` 無障礙樹參照與 MCP 操控多款瀏覽器。 |
-| 2026-12-21 | 2026-12-21 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 55,800 | 原 `block/goose`；後端無關、CLI＋桌面雙模式的 MCP／ACP 本地可擴充代理。 |
-| 2026-12-21 | 2026-12-21 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/openspec) | 77,500 | 輕量級 Brownfield 規格驅動開發工具，支援 Delta 變更模型與 30+ 種代理 Skills。 |
-| 2026-12-20 | 2026-12-20 | [cline/cline](https://github.com/cline/cline) | 72,300 | 進化為 IDE 擴充、CLI 與 SDK 三棲平台，內建 Ollama／LM Studio 本機模型分頁。 |
-| 2026-12-20 | 2026-12-20 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 41,200 | 微軟 Playwright 官方 MCP Server，以結構化無障礙樹操作網頁、免視覺模型。 |
-| 2026-12-20 | 2026-12-20 | [upstash/context7](https://github.com/upstash/context7) | 66,700 | 即時技術文件索引平台，支援 MCP 與 `ctx7` CLI + Skills 雙模式防範 API 幻覺。 |
-| 2026-12-20 | 2026-12-20 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 8,100 | Gemini 官方實驗技能庫，含平行多代理 `deep-research` 與前端設計／視差敘事技能。 |
-| 2026-12-19 | 2026-12-19 | [langgenius/dify](https://github.com/langgenius/dify) | 163,000 | 開源 Agentic Workflow 與 RAG 平台，支援雙向 MCP、Inline Agent 與多模型自架。 |
-| 2026-12-19 | 2026-12-19 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,000 | 視覺化自動化平台，原生支援雙向 MCP Client／Server 與 400+ 服務節點整合。 |
-| 2026-12-19 | 2026-12-19 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6,600 | Google Gemini 官方 API／Live API／CLI 技能庫，顯著提升最新 SDK 程式碼正確率。 |
-| 2026-12-19 | 2026-12-19 | [github/spec-kit](https://github.com/github/spec-kit) | 156,000 | GitHub 官方規格驅動開發（SDD）工具組，支援跨代理技能生成與企業流程客製化。 |
-| 2026-12-19 | 2026-12-19 | [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 3,100 | Markdown 為真相來源、Milvus Lite 為可重建影子索引的跨代理持久記憶層。 |
-| 2026-12-18 | 2026-12-18 | [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 34,800 | 將 MCP over WebSocket／MQTT 延伸至 ESP32 的開源硬體串流語音 AI 助理。 |
-| 2026-12-18 | 2026-12-18 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21,800 | 端到端強型別 Python Agent 框架，支援 MCP、Pydantic Graph、持久執行與 Logfire。 |
-| 2026-12-18 | 2026-12-18 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,300 | 內建 LSP、真實除錯器、隔離 Subagents 與原生 Windows 支援的終端機代理（`omp`）。 |
-| 2026-12-18 | 2026-12-18 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96,500 | 多代理程式碼知識圖譜與互動式 Web Dashboard，支援領域知識萃取與主流代理。 |
-| 2026-12-17 | 2026-12-17 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 123,200 | 跨會話持久記憶系統，採三層漸進式揭露、SQLite FTS5 + Chroma 與 Web Viewer。 |
-| 2026-12-17 | 2026-12-17 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | 34,000 | Codex CLI 工作流與多代理編排層（OMX），含 `tmux`／Worktree `$team` 與 Token 追蹤。 |
-| 2026-12-17 | 2026-12-17 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 1,900 | 零 API 成本索引 55 種代理本機對話紀錄，單一 Go 執行檔＋超輕量 MCP Schema。 |
-| 2026-12-16 | 2026-12-16 | [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) | 5,624 | 免 API Key、\$0 成本的本地優先平行多引擎網路檢索與監控 MCP 伺服器。 |
-| 2026-12-16 | 2026-12-16 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 42,200 | 火山引擎開源上下文資料庫，採 `viking://` 虛擬檔案系統與 L0/L1/L2 按需載入。 |
-| 2026-12-16 | 2026-12-16 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | 31,400 | 上千款 SaaS 預整合工具套件、託管認證與 Tool Router 單一 MCP 端點平台。 |
-| 2026-12-16 | 2026-12-16 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,400 | 跨 14+ 通訊平台部署的開源 AI 助手閘道，支援 MCP、Skills 與安全執行沙盒。 |
-| 2026-12-15 | 2026-12-15 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 233,000 | 不綁定供應商的開源 AI Coding Agent，`build`/`plan` 雙模式與 Rust 原生客戶端。 |
-| 2026-12-15 | 2026-12-15 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 67,500 | 港大開源代理原生個人化學習與研究工作區，採三層記憶架構與多引擎 RAG。 |
-| 2026-12-15 | 2026-12-15 | [BeehiveInnovations/pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) | 11,900 | 多模型協作編排 MCP Server，串接 Claude Code、Codex CLI 與 Gemini CLI 團隊運作。 |
-| 2026-12-15 | 2026-12-15 | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 29,000 | Python／TypeScript 雙棲 MCP 標準應用開發框架，含 FastMCP Gateway 與 Apps。 |
-| 2026-12-15 | 2026-12-15 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,300 | 跨 13 種代理的模組化技能庫，收錄 410+ 技能、120+ 代理與零依賴 Python 工具。 |
-| 2026-12-14 | 2026-12-14 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,300 | Claude Code 團隊優先多代理編排框架，支援 `/autopilot`、`RALPLAN` 與平行工作流。 |
-| 2026-07-23 | 2026-07-26 | [penecho/penecho](https://github.com/penecho/penecho) | 1,607 | 讓人與 AI 透過手寫、公式、圖表和空間關係在同一張畫布上思考。 |
-| 2026-07-23 | 2026-07-26 | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | 391 | 編排多個 AI Agent，在程式碼中尋找真實漏洞。 |
-| 2026-07-21 | 2026-07-21 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 25,733 | 以自然語言驅動交易研究與策略流程的個人交易 Agent。 |
-| 2026-07-21 | 2026-07-21 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | 24,442 | 在本機評估職缺、客製履歷、撰寫求職信並準備面試的 AI 求職框架。 |
-| 2026-07-21 | 2026-07-21 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 14,257 | 給 Claude Code、Cursor、Codex 使用的 anti-AI-slop 設計 skill。 |
-| 2026-07-21 | 2026-07-21 | [ogulcancelik/herdr](https://github.com/ogulcancelik/herdr) | 18,786 | 在終端機同時管理、切換與監控多個 AI coding agents。 |
-| 2026-07-21 | 2026-07-21 | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 23,307 | 為 codebase 建立持久地圖，讓 AI coding 工具只讀真正相關的內容。 |
-| 2026-07-19 | 2026-07-19 | [axislab-top/Foundry](https://github.com/axislab-top/Foundry) | 523 | 把一個想法轉成能運作的 AI-powered company。 |
-| 2026-07-19 | 2026-07-19 | [Brain0-ai/brain0](https://github.com/Brain0-ai/brain0) | 457 | 記錄 AI 寫程式背後的 prompts 與決策，提供稽核、風險和來源追蹤。 |
-| 2026-07-19 | 2026-07-19 | [bkingfilm/lapian-notes](https://github.com/bkingfilm/lapian-notes) | 371 | 本地 AI 電影拉片工具，自動生成劇情時間軸、結構樹與情緒曲線。 |
-| 2026-07-18 | 2026-07-26 | [HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | 1,856 | 讓 Claude 或其他 LLM 以場景感知、去重影格與逐字稿理解影片的本地工具。 |
-| 2026-07-18 | 2026-07-23 | [deer-flow/llm-space](https://github.com/deer-flow/llm-space) | 1,167 | 桌面 agent 原型工具，可檢視 harness 步驟、重播失敗案例並評估效能。 |
-| 2026-07-17 | 2026-07-26 | [William-Lu-stack/Flawless](https://github.com/William-Lu-stack/Flawless) | 850 | 面向 Kubernetes 與雲端基礎設施的 AI SRE（AgenticOps）自動化工具。 |
-| 2026-07-15 | 2026-07-26 | [AlephAITech/WorkBuddyGuide](https://github.com/AlephAITech/WorkBuddyGuide) | 1,278 | WorkBuddy 的開源實戰指南，彙整工作流、Skills、MCP、自動化與多代理範例。 |
-| 2026-07-15 | 2026-07-26 | [Sahir619/fable-method](https://github.com/Sahir619/fable-method) | 1,908 | 將 Claude Fable 5 工作方法整理成可供不同模型使用的 think／act 技能集與評測。 |
-| 2026-07-14 | 2026-07-26 | [SmileLikeYe/agent-chief](https://github.com/SmileLikeYe/agent-chief) | 1,014 | local-first 的注意力守門層，將 agent、警報與資訊流整合成單一可信介面。 |
-| 2026-07-11 | 2026-07-11 | [modiqo/cliare](https://github.com/modiqo/cliare) | 712 | CLI「代理就緒度」量測工具，評估命令列工具對 AI agent 的友善程度。 |
-| 2026-07-10 | 2026-07-22 | [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) | 891 | Hermes agent 的原生 iPhone App，讓個人 AI 代理可在行動裝置使用。 |
-| 2026-07-10 | 2026-07-26 | [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 1,001 | 個人投資研究 Agent，涵蓋 A 股／美股／港股的復盤、資訊雷達與持倉研究。 |
-| 2026-07-09 | 2026-07-21 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 58,754 | 讓 AI 代理透過 CLI 搜尋並讀取 Twitter、Reddit、YouTube、GitHub 等平台內容。 |
-| 2026-07-09 | 2026-07-21 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 40,540 | 開源的 agentic 影片製作系統，把 AI 編碼助手變成多工具製片工作室。 |
-| 2026-07-09 | 2026-07-09 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 55,908 | LLM 驅動的多市場股票分析系統，整合行情、新聞、看板與自動推播。 |
-| 2026-07-09 | 2026-07-21 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 29,126 | 搭配 AI 編碼代理快速複製網站，產出可用的專案骨架。 |
-| 2026-07-09 | 2026-12-17 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,100 | 高效能程式碼理解 MCP，將 codebase 建成持久化知識圖譜。 |
-| 2026-07-09 | 2026-07-09 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 23,063 | 產品經理用的 agent 技能、指令與外掛市集，覆蓋策略到成長流程。 |
-| 2026-07-09 | 2026-07-21 | [stablyai/orca](https://github.com/stablyai/orca) | 23,671 | 專為同時操控多個並行代理而生的 ADE。 |
-| 2026-07-09 | 2026-07-09 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 12,506 | NVIDIA 開源的 AI agent skills 安全掃描器，偵測漏洞與惡意樣態。 |
-| 2026-07-09 | 2026-07-09 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 13,792 | 免費 AI gateway，以單一端點串接多家模型供應商並節省 token。 |
-| 2026-07-08 | 2026-07-26 | [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience) | 2,778 | 面向科學研究的 AI workbench，加速實驗設計、資料分析與研究流程。 |
-| 2026-07-08 | 2026-07-11 | [eli-labz/Third-Eye](https://github.com/eli-labz/Third-Eye) | 934 | 生產級 OSINT 平台，提供多情報領域的即時態勢感知。 |
-| 2026-07-08 | 2026-07-18 | [modiqo/skillspec](https://github.com/modiqo/skillspec) | 979 | 讓 agent 技能可依循、可測試、可驗證的規格與診斷工具。 |
-| 2026-07-06 | 2026-07-26 | [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 5,194 | 多代理紅隊演練平台，用於自動化滲透與攻擊性資安測試。 |
-| 2026-07-06 | 2026-07-06 | [alchaincyf/fanbox](https://github.com/alchaincyf/fanbox) | 887 | 「vibe coding」駕駛艙，集中檔案、終端機與每次改動檢視。 |
-| 2026-07-05 | 2026-07-22 | [jmerelnyc/Talos](https://github.com/jmerelnyc/Talos) | 988 | Talos 網路 GPU 工作節點客戶端，承接推論任務並回報運行時間。 |
-| 2026-07-05 | 2026-07-18 | [sums001/Windows-Copilot-API](https://github.com/sums001/Windows-Copilot-API) | 1,133 | 將 Windows Copilot 逆向封裝成 OpenAI-compatible API；使用前需留意合規。 |
-| 2026-07-03 | 2026-12-23 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,200 | 用 YAGNI 約束 AI coding agent，主張少寫程式碼、避免過度工程。 |
-| 2026-07-03 | 2026-07-08 | [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) | 11,590 | 小米開源的程式碼代理專案，主打模型與 agent 共同演化。 |
-| 2026-07-03 | 2026-07-10 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 6,930 | 統一調度 Claude Code、Codex、Cursor 等多種代理的 meta-harness。 |
-| 2026-07-03 | 2026-07-06 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 5,943 | loop engineering 模式、範本與 CLI，設計能持續提示 AI agent 的系統。 |
-| 2026-07-03 | 2026-07-17 | [shy3130/tickflow-stock-panel](https://github.com/shy3130/tickflow-stock-panel) | 2,220 | LLM 驅動的 A 股選股、監控與回測量化工作台。 |
-| 2026-07-03 | 2026-07-10 | [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | 2,272 | 在終端機執行 AI 驅動自動化測試的 TestSprite 官方 CLI。 |
-| 2026-07-03 | 2026-07-13 | [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) | 708 | 建構與評測 AI agent 的精選論文、工具、演講與 benchmark 清單。 |
-| 2026-07-03 | 2026-07-14 | [raiyanyahya/recall](https://github.com/raiyanyahya/recall) | 708 | Claude Code 持久記憶工具，local-first 並用摘要節省 token。 |
-| 2026-07-03 | 2026-07-06 | [tigicion/dao-code](https://github.com/tigicion/dao-code) | 1,604 | DeepSeek-V4 取向的終端機 coding agent，支援 1M context、MCP 與 Hooks。 |
+- [🏆 編輯精選：從這裡開始](#-編輯精選從這裡開始)
+- [🧭 30 秒選型指南](#-30-秒選型指南)
+- [🗺️ AI Agent 技術地圖](#-ai-agent-技術地圖)
+- [📚 Repo 全索引](#-repo-全索引)
+  - [01. Agent Frameworks 與 Orchestration](#01-agent-frameworks-與-orchestration)
+  - [02. Coding Agents 與開發工作台](#02-coding-agents-與開發工作台)
+  - [03. Skills、Prompt Workflow 與規格驅動開發](#03-skillsprompt-workflow-與規格驅動開發)
+  - [04. Browser Automation 與 Computer Use](#04-browser-automation-與-computer-use)
+  - [05. Memory、Context Engineering 與 RAG](#05-memorycontext-engineering-與-rag)
+  - [06. Evaluation、Security 與 Governance](#06-evaluationsecurity-與-governance)
+  - [07. Enterprise Integration、Data 與 Infrastructure](#07-enterprise-integrationdata-與-infrastructure)
+  - [08. AI 商業應用與多模態產品](#08-ai-商業應用與多模態產品)
+  - [09. 學習資源與研究](#09-學習資源與研究)
+- [🎓 Advanced Agent Orchestration & Harness Engineering](#-advanced-agent-orchestration--harness-engineering)
+- [⚔️ 常見選型對決](#️-常見選型對決)
+- [🛠️ 從收藏到實作：五個 Project Blueprints](#️-從收藏到實作五個-project-blueprints)
+- [🗓️ 30 天學習路線](#️-30-天學習路線)
+- [📏 企業級 Agent 驗收框架](#-企業級-agent-驗收框架)
+- [📊 SWOT](#-swot這份資源庫的價值與限制)
+- [🔎 收錄標準與資料可信度](#-收錄標準與資料可信度)
+- [🤝 貢獻指南](#-貢獻指南)
+- [📖 核心參考資料](#-核心參考資料)
 
 ---
 
-## 📅 歷史報告
+## 🏆 編輯精選：從這裡開始
 
-| 日期 | 原始收錄數 | 去重新增 | 完整報告 |
-|:---|---:|---:|:---|
-| **2026-12-25** | 51 | 48 | [12 月特輯 →](./ai-repos-2026-12-25.md) |
-| **2026-07-26** | 10 | 0 | [今日速報 →](./ai-repos-2026-07-26.md) |
-| 2026-07-25 | 10 | 0 | [成長故事 →](./ai-repos-2026-07-25.md) |
-| 2026-07-23 | 10 | 2 | [新星專案 →](./ai-repos-2026-07-23.md) |
-| 2026-07-22 | 10 | 0 | [開源黑馬 →](./ai-repos-2026-07-22.md) |
-| 2026-07-21 | 10 | 5 | [趨勢特刊 →](./ai-repos-2026-07-21.md) |
-| 2026-07-20 | 10 | 0 | [開源黑馬 →](./ai-repos-2026-07-20.md) |
-| 2026-07-19 | 14 | 3 | [Agent 專案 →](./ai-repos-2026-07-19.md) |
-| 2026-07-18 | 10 | 2 | [查看 →](./ai-repos-2026-07-18.md) |
-| 2026-07-17 | 10 | 1 | [查看 →](./ai-repos-2026-07-17.md) |
-| 2026-07-16 | 10 | 0 | [查看 →](./ai-repos-2026-07-16.md) |
-| 2026-07-15 | 10 | 2 | [查看 →](./ai-repos-2026-07-15.md) |
-| 2026-07-14 | 10 | 1 | [查看 →](./ai-repos-2026-07-14.md) |
-| 2026-07-13 | 10 | 0 | [查看 →](./ai-repos-2026-07-13.md) |
-| 2026-07-11 | 10 | 1 | [查看 →](./ai-repos-2026-07-11.md) |
-| 2026-07-10 | 10 | 2 | [查看 →](./ai-repos-2026-07-10.md) |
-| **2026-07-09** | 9 | 9 | [查看 →](./ai-repos-2026-07-09.md) |
-| 2026-07-08 | 8 | 3 | [查看 →](./ai-repos-2026-07-08.md) |
-| 2026-07-06 | 9 | 2 | [查看 →](./ai-repos-2026-07-06.md) |
-| 2026-07-05 | 9 | 2 | [查看 →](./ai-repos-2026-07-05.md) |
-| 2026-07-03 | 9 | 9 | [查看 →](./ai-repos-2026-07-03.md) |
+> **推薦理由基於技術學習與應用場景，不代表 Star 排名，也不保證符合正式環境要求。**
+
+| 你想解決的問題 | 優先研究 | 為什麼值得看 | 第一個可驗證成果 |
+|---|---|---|---|
+| 搭建完整 Agent Harness | [Deep Agents](https://github.com/langchain-ai/deepagents) | 工具、檔案系統、任務規劃與 Subagent 的可組合設計 | 完成具有工具呼叫與人工審查的 Agent |
+| 多個 Agent 協調工作 | [Paperclip](https://github.com/paperclipai/paperclip) | 從任務、角色、預算到審批的組織化管理 | 多 Agent 不重複領取任務 |
+| 改善 Coding Agent 開發品質 | [Superpowers](https://github.com/obra/superpowers) | 規格、TDD、Worktree、Code Review 的工程流程 | 與原生 Agent 做同題 A/B Test |
+| 將 Skills 系統化 | [Anthropic Skills](https://github.com/anthropics/skills) | Skill 格式、範例與能力封裝模式 | 做出一個可重用的 `SKILL.md` |
+| Agent 操作網頁 | [agent-browser](https://github.com/vercel-labs/agent-browser) | 結構化頁面觀察與瀏覽器操作 CLI | 完成三種網站操作任務 |
+| Agent 操作桌面軟體 | [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | 作業系統 Accessibility API 與可定位的 UI 元素 | 在隔離環境完成桌面工作流 |
+| Agent 跨 Session 記住進度 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | 開發活動記錄與記憶檢索 | 第二次 Session 少做多少重複工作 |
+| 長期知識與反思 | [Hindsight](https://github.com/vectorize-io/hindsight) | Retain / Recall / Reflect 模式 | 測量跨任務記憶的品質 |
+| Agent 程式碼安全審查 | [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | 漏洞尋找與獨立驗證的分工 | 可重現、具證據的稽核結果 |
+| Agent 行為測試 | [Agent Lightning](https://github.com/microsoft/agent-lightning) | Agent 軌跡蒐集與訓練研究 | 建立任務 Reward 與評估集 |
+| 企業資料語意層 | [NVIDIA Auto-Ontology](https://github.com/NVIDIA/auto-ontology) | 商業術語、資料關係與 Text-to-SQL 治理 | 檢查 Agent 能否正確判斷資料不足 |
+| AI Agent 成本與權限治理 | [Nasiko](https://github.com/Nasiko-Labs/nasiko) | Model Routing、Agent Control 與觀測性方向 | 每項任務可追蹤成本與工具使用 |
+
+**只選三個入門？** 建議先用 **Deep Agents → Superpowers → agent-browser**，分別建立 Agent 基礎、工程交付流程，以及能驗收的工具執行能力。
 
 ---
 
-## 🧭 趨勢雷達
+## 🧭 30 秒選型指南
 
-| 趨勢 | 觀察 |
-|:---|:---|
-| **Agentic 內容製作** | 影片生成、網站複製、研究工作台開始把「多工具代理流程」產品化。 |
-| **程式碼記憶與 MCP** | codebase 索引、持久記憶、技能規格正在成為 AI coding agent 的基礎設施。 |
-| **Agent skills 安全** | 技能市集與技能掃描同時升溫，代表 agent 擴充能力開始需要安全邊界。 |
-| **AI 資安與 OSINT** | 紅隊演練、自動化情報分析與社群資料讀取工具快速增加。 |
-| **多代理編排** | meta-harness、ADE、gateway 持續出現，開發者想在同一層抽換與協調不同代理。 |
-| **Agent 可用性延伸** | 原生行動端代理與 CLI agent-ready 評測工具出現，焦點從代理能力延伸到跨裝置使用與工具相容性。 |
-| **Agent 工作流資產化** | 實戰指南與可攜式技能集把工作流程、Skills、MCP 與評測包裝成可複用的開源資產。 |
-| **多模態與 Agent 可觀測性** | 本地影片理解與 agent 執行重播工具開始出現，讓多模態輸入與失敗分析更容易進入日常開發流程。 |
-| **多 Agent 開發環境** | orca、herdr 等工具把多個 coding agents 當成可並行調度、監控與切換的團隊。 |
-| **反 AI 味與成果導向工具** | hallmark、AI 求職與影片理解專案都以一句話可懂的成果切中使用者痛點。 |
-| **聊天框之外的人機介面** | penecho 把手寫、公式、圖表與空間關係帶進 AI 協作，白板可能成為新的互動入口。 |
-| **多 Agent 資安工具** | T3MP3ST 與 open-kritt 分別處理紅隊演練和程式碼漏洞，專業安全流程正在 Agent 化。 |
+| 你的真實需求 | 第一個要查的專案 | 也值得比較 | 避免的誤區 |
+|---|---|---|---|
+| 用 Python 建立可以呼叫工具的 Agent | [Deep Agents](https://github.com/langchain-ai/deepagents) | [LangGraph](https://github.com/langchain-ai/langgraph) | 不要把所有流程都包成自由循環的 Agent |
+| 任務流程有固定分支、人工核准與狀態恢復 | [LangGraph](https://github.com/langchain-ai/langgraph) | [Deep Agents](https://github.com/langchain-ai/deepagents) | 不要只靠 Prompt 保證狀態一致 |
+| 多個 Coding Agents 平行開發 | [Worktrunk](https://github.com/max-sixty/worktrunk) | [Orca](https://github.com/stablyai/orca) | Worktree 不會隔離資料庫、Port 與外部服務 |
+| 跨多個 Session 持續開發 | [Beads](https://github.com/gastownhall/beads) | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Memory ≠ Task Tracking |
+| Agent 研究網站並取得資料 | [Scrapling](https://github.com/D4Vinci/Scrapling) | [agent-browser](https://github.com/vercel-labs/agent-browser) | 不代表能合法或穩定取得所有網站 |
+| 在沒有 API 的桌面系統完成操作 | [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | [Mika](https://github.com/wangzan101/Mika)（Android） | 不要在正式帳號直接測試高權限操作 |
+| 企業知識庫問答 | [WeKnora](https://github.com/Tencent/WeKnora) | [Hindsight](https://github.com/vectorize-io/hindsight) | 檢索到文件不等於答案必然正確 |
+| 企業 SQL 問答 | [Auto-Ontology](https://github.com/NVIDIA/auto-ontology) | [WeKnora](https://github.com/Tencent/WeKnora) | Schema 不是商業指標定義 |
+| Agent 上線前評估 | [iFixAi](https://github.com/ifixai-ai/iFixAi) | [Agent Lightning](https://github.com/microsoft/agent-lightning) | 不要把模型當裁判的評分視為最終事實 |
+| 私有模型與推論最佳化 | [FreeToken](https://github.com/FlashML-org/FreeToken) | [colibri](https://github.com/JustVugg/colibri) | 能載入模型 ≠ 可接受的推論速度 |
+| AI 影片與產品動畫 | [HyperFrames](https://github.com/heygen-com/hyperframes) | [OpenMontage](https://github.com/calesthio/OpenMontage) | 自動製作仍需素材授權及 QA |
+| 社群內容生產與排程 | [Postiz](https://github.com/gitroomhq/postiz-app) | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Trending 不等於經過時序驗證的爆文 |
 
 ---
 
-## 🎯 整理規則
+## 🗺️ AI Agent 技術地圖
 
 ```text
-去重鍵     → GitHub owner/repo URL
-主索引     → 同一 repo 只保留一次，使用最後一次觀測到的星數與描述
-日期欄位   → 首次收錄 = 第一次進入日報；最後觀測 = 最近一次出現在日報
-歷史報告   → 保留原始每日排序與當日資料，方便回看當天榜單脈絡
+                           ┌─────────────────────────────┐
+                           │         Business Goal       │
+                           │       需求 / KPI / ROI       │
+                           └──────────────┬──────────────┘
+                                          │
+                           ┌──────────────▼──────────────┐
+                           │   Agent Orchestration       │
+                           │  LangGraph / Deep Agents    │
+                           └──────────────┬──────────────┘
+                                          │
+             ┌────────────────────────────┼───────────────────────────┐
+             │                            │                           │
+      ┌──────▼──────┐              ┌──────▼──────┐             ┌──────▼──────┐
+      │ Skills / SOP│              │ Tools / MCP │             │Memory / RAG │
+      │ Superpowers │              │ Browser     │             │ Hindsight   │
+      │ Anthropic   │              │ Desktop/API │             │ Claude-Mem  │
+      └──────┬──────┘              └──────┬──────┘             └──────┬──────┘
+             │                            │                           │
+             └────────────────────────────┼───────────────────────────┘
+                                          │
+                           ┌──────────────▼──────────────┐
+                           │  Execution / Sandbox / CI   │
+                           │ Worktree / Docker / Floci   │
+                           └──────────────┬──────────────┘
+                                          │
+                           ┌──────────────▼──────────────┐
+                           │ Evaluation / Governance     │
+                           │ Security / Trace / Approval │
+                           └──────────────┬──────────────┘
+                                          │
+                           ┌──────────────▼──────────────┐
+                           │      Accepted Outcome       │
+                           │ Quality · Cost · Reliability│
+                           └─────────────────────────────┘
 ```
 
-**資料口徑提醒**
+### 先分清楚六個常被混用的概念
 
-- 2026-07-03、2026-07-05、2026-07-06、2026-07-08、2026-07-10、2026-07-11、2026-07-13 至 2026-07-20、2026-07-22、2026-07-23、2026-07-25 與 2026-07-26 報告主要鎖定近 30 天內建立的 AI / LLM / Agent 專案。
-- 2026-07-09 與 2026-07-21 報告改以 GitHub Trending 週榜／月榜與專案頁觀測近期爆紅專案，因此部分項目建立時間早於 30 天窗口。
-- 星數、建立日期與描述皆以各日報中的觀測資料為準，GitHub 即時數值可能已不同。
+| 名詞 | 白話定義 | 典型關注點 |
+|---|---|---|
+| **Framework** | 建立 Agent 互動、狀態與流程的函式庫 | Graph、State、Tool Calls |
+| **Harness / Runtime** | 讓 Agent 真正工作的一整套執行環境 | Tool Loop、Filesystem、Context、Sandbox |
+| **Orchestrator** | 協調不同 Agent、任務與依賴 | Dispatch、Retry、Queue、Approval |
+| **Skill** | 可重複使用的工作指引與資源 | `SKILL.md`、Scripts、References |
+| **MCP / Tool** | 提供 Agent 可呼叫的外部能力 | API、Browser、Desktop、Permissions |
+| **Evaluation / Governance** | 驗證成果並控制風險 | Accuracy、Policy、Audit、Cost |
+
+> [!TIP]
+> **不要預設 Multi-Agent 一定更好。** 如果任務能清楚拆成固定步驟，先考慮 Deterministic Workflow；只有需要多個獨立專業判斷、平行探索或分工審查時，再考慮 Subagents / Agent Teams。
+
+---
+
+## 📚 Repo 全索引
+
+**閱讀方式：** `⭐ 推薦起點` 表示編輯特別推薦先研究，**不是**官方徽章；`🧪 實驗研究` 表示建議先在隔離環境驗證。所有專案均需自行確認授權、相容性及目前維護狀態。
+
+### 01. Agent Frameworks 與 Orchestration
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [LangGraph](https://github.com/langchain-ai/langgraph) ⭐ | 有狀態的 Graph、分支、循環與持續工作流程 | 企業工作流程、人工核准、復原 |
+| [Deep Agents](https://github.com/langchain-ai/deepagents) ⭐ | 具有規劃、工具、Subagents 的 Agent Harness | 想快速建立完整 Agent |
+| [AgentScope Java 2.0](https://github.com/agentscope-ai/agentscope-java) | 分散式 Agent、工具核准、Sandbox、Session 恢復 | Java 企業 Agent 與長時間任務；需自行驗證正式部署 |
+| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | 軟體開發 Agent 平台與執行環境 | Coding Agent 平台、隔離執行 |
+| [Paperclip](https://github.com/paperclipai/paperclip) ⭐ | AI Agent 的組織、任務、預算與批准 | 多 Agent 持續運作管理 |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | 桌面型專業 Agent 分工與交付 | 多角色桌面工作台 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 🧪 | Plugin-first Agent Runtime 設計 | 研究 Harness 可擴充架構 |
+| [dsh-superagent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) 🧪 | GitHub 事件觸發、任務授權與長時間執行 | Proactive / Event-driven Agents |
+| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 多角色 Agent 階層與工作規則 | 學習 Agent Team 組織設計 |
+| [RocketRide](https://github.com/rocketride-org/rocketride-server) | 視覺化 AI Pipeline 與可攜式工作流程 | Pipeline 設計、非工程師共同審查 |
+| [Parlant](https://github.com/emcie-co/parlant) | 對話式 Agent 的業務規則與客戶互動 | 客服、對話合規、規則化回應 |
+| [Temporal Agent Kit](https://github.com/temporal-community/temporal-agent-kit) 🧪 | Durable workflow、跨重啟恢復、Human Approval、Code Mode | Python/TS 長時間任務；API 實驗中，固定版本 |
+| [Raven](https://github.com/EverMind-AI/Raven) 🧪 | 異質 Agent DAG、動態重新規劃、Evolver、執行軌跡 | Meta-harness、研究與跨 Agent 分工；不等於耐久分散式佇列 |
+| [LoopX](https://github.com/loopx-project/loopx) 🧪 | 持久 Goal、Todo、Claim/Lease、Heartbeat、證據及人工決策 | 24/7 目標導向 Agent；部分整合仍實驗中 |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) 🧪 | 多 Harness、獨立驗收審查、人工簽核與 Plugin 治理 | 企業跨角色交付；Public Beta，不能視為已通過企業驗收 |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) | Durable Objects、子 Agent、排程、Code Mode、耐久 Workflows | TypeScript 事件驅動 Agent；評估 Cloudflare 平台依賴 |
+| [GitHub Agentic Workflows](https://github.com/github/gh-aw) | Markdown 工作流、事件觸發、Sandbox、受限 Safe Outputs | Agentic CI / 受控寫入；鎖定修補版本並保留傳統 CI 測試 |
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) ⭐ | 事件喚醒、CLI Agent 派工、人工決策、使用量追蹤 | Ambient Agent、背景任務；MIT，外部操作仍須獨立授權 |
+| [Pydantic AI / Harness](https://github.com/pydantic/pydantic-ai) ⭐ | 型別化 Agent、可組合 Capabilities、耐久子代理人、Code Mode、Eval | Python 自建 Harness；MIT，固定 SDK / Harness 版本並驗證安全修補 |
+
+### 02. Coding Agents 與開發工作台
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [T3 Code](https://github.com/pingdotgg/t3code) ⭐ | 遠端管理多種 Coding Agent 工作階段 | 手機、桌面及遠端開發 |
+| [Worktrunk](https://github.com/max-sixty/worktrunk) ⭐ | Git Worktree 建立、切換、整合 | 多個 Agent 平行改程式 |
+| [Orca](https://github.com/stablyai/orca) | 平行 Coding Agents、結果比較與審查 | 同題多模型、多種實作比較 |
+| [Beads](https://github.com/gastownhall/beads) ⭐ | 持續任務、相依關係及工作狀態 | 跨 Session、長期工程任務 |
+| [ThinkRail](https://github.com/JetBrains/thinkrail) | Agentic IDE 與 Living Specifications | 規格驅動、IDE 整合 |
+| [Codync](https://github.com/leepokai/Codync) | 行動裝置遠端操作及協作 Coding Agents | Chat-based Agent Teams |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 聊天式本機 Agent 工作台 | 個人助理、Computer Use |
+| [OpenIDEA](https://github.com/l0ng-ai/openidea) | Rust 原生 IDE 與開發工具架構 | 研究 Native Tooling 與 IDE |
+| [Craft Anything](https://github.com/storytold/craft-anything) 🧪 | 研究既有軟體的可觀察行為並比較重建成果 | 具合法授權的舊系統翻新 |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Team 工作流、規劃、執行、驗證及修復 | Claude Code 協作流程；外掛非官方原生功能 |
+| [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | Codex Hooks、Agent Teams、HUD 與工作流程擴充 | Codex 多 Agent CLI 教學；依版本檢查實際功能 |
+
+
+### 03. Skills、Prompt Workflow 與規格驅動開發
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [Anthropic Skills](https://github.com/anthropics/skills) ⭐ | Agent Skills 範例、`SKILL.md` 與資源封裝 | 學習建立可重用 Skill |
+| [Superpowers](https://github.com/obra/superpowers) ⭐ | 需求探索、TDD、計畫、審查流程 | 提升 Coding Agent 交付品質 |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) ⭐ | 需求變更的提案、規格、設計、任務與歸檔 | 既有專案需求治理、跨 Session 交付 |
+| [gstack](https://github.com/garrytan/gstack) ⭐ | 產品探索、架構、Code Review、QA、Release 的 Skills | Coding Agent 端到端交付；Codex 支援仍標示實驗性 |
+| [GitHub Spec Kit](https://github.com/github/spec-kit) | 可組合的規格驅動開發、Bug Fix 與評估流程 | 團隊標準化開發流程及品質關卡 |
+| [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) ⭐ | Agents、Skills、Hooks、Rules 組合 | 研究 Harness Configuration |
+| [Matt Pocock Skills](https://github.com/mattpocock/skills) | 需求訪談、規格、Ticket、實作與 Review | 工程化 Skill Workflow |
+| [Google Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | 完整上下文設計、獨立上下文審查 | 規格品質與交叉驗證 |
+| [Vercel Skills CLI](https://github.com/vercel-labs/skills) ⭐ | Skills 搜尋、安裝、更新與管理 | 統一 Skills 管理流程 |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | UI Accessibility、Layout、State Testing | 前端品質與邊界測試 |
+| [Unslop](https://github.com/heydamir/unslop) | 既有 UI 的設計檢查與改善 | AI 產生介面的視覺精修 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Art Direction 與前端視覺品質流程 | 介面設計方向與 Browser QA |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO/GEO 與內容檢查 Skills | 搜尋行銷內容工作流 |
+
+### 04. Browser Automation 與 Computer Use
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [agent-browser](https://github.com/vercel-labs/agent-browser) ⭐ | 結構化頁面 Snapshot 與操作 CLI | Browser Agent 開發 |
+| [Lightpanda](https://github.com/lightpanda-io/browser) ⭐ | 輕量化 Browser Engine 與自動化 | 瀏覽器執行效能研究 |
+| [Agent Desktop](https://github.com/vercel-labs/agent-desktop) ⭐ | Accessibility API 與桌面操作 | 無 API 的桌面工作流 |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) ⭐ | Python 爬取、解析、資料取得 | 公開網頁資料蒐集 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 跨平台內容讀取工具 | Research Agent 的資料來源層 |
+| [Mika](https://github.com/wangzan101/Mika) 🧪 | Android App 控制與行動 Agent | 行動裝置工作自動化 |
+| [AI Goofish Monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 定期蒐集、AI 分析與通知系統 | 研究監控產品架構 |
+
+> [!CAUTION]
+> 網頁讀取與自動化工具**不代表**可以任意存取受保護內容。請遵守目標服務的使用條款、授權、隱私規定與合理速率限制，並避免繞過存取控制。
+
+### 05. Memory、Context Engineering 與 RAG
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) ⭐ | Session 工作紀錄、持續記憶與檢索 | Coding Agent 重複工作太多 |
+| [Hindsight](https://github.com/vectorize-io/hindsight) ⭐ | 長期記憶、回想與反思 | 跨任務經驗累積 |
+| [Context Mode](https://github.com/mksglu/context-mode) ⭐ | 工具輸出裁切、索引與 Context 控制 | 大量工具輸出消耗 Tokens |
+| [XERJ](https://github.com/xerj-org/xerj) | 本機搜尋、程式碼/文件索引、MCP | Repo 與文件檢索 |
+| [WeKnora](https://github.com/Tencent/WeKnora) | 知識庫問答與 RAG 應用 | 企業文件知識服務 |
+| [OpenViking](https://github.com/volcengine/OpenViking) | Agent Context / Memory 組織 | 分層上下文管理研究 |
+| [Code-Graph-RAG](https://github.com/vitali87/code-graph-rag) | 程式碼知識圖譜與 RAG | 跨檔案程式結構理解 |
+
+### 06. Evaluation、Security 與 Governance
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) ⭐ | 安全審查、候選漏洞驗證、證據整理 | Coding Agent Code Security |
+| [iFixAi](https://github.com/ifixai-ai/iFixAi) ⭐ | Agent 行為、越權、政策及對抗測試 | Agent 上線前驗收 |
+| [Agent Lightning](https://github.com/microsoft/agent-lightning) ⭐ | Agent Rollout 蒐集與強化學習 | 進階 Agent Training / Evaluation |
+| [Microsoft TokenEconomizer](https://github.com/microsoft/TokenEconomizer) ⭐ | Micro-skills、Tool Pruning、Failure-loop Intervention | Coding Agent 成本 A/B Test；作者成效須自行重現 |
+| [NVIDIA Auto-Ontology](https://github.com/NVIDIA/auto-ontology) ⭐ | 商業語意層與 Text-to-SQL 評估 | 企業資料問答可信度 |
+| [Nasiko](https://github.com/Nasiko-Labs/nasiko) 🧪 | Agent 身分、模型路由、成本與工具管控 | Agent Control Plane |
+| [AiSOC](https://github.com/beenuar/AiSOC) 🧪 | AI 輔助安全事件調查與審查 | Security Operations |
+
+### 07. Enterprise Integration、Data 與 Infrastructure
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [Spotify Portal AI Plugins](https://github.com/spotify/portal-ai-plugins) ⭐ | 內部服務目錄、受控操作、開發者平台整合 | Enterprise Tool Gateway |
+| [NetBird](https://github.com/netbirdio/netbird) | Zero Trust 網路與安全存取 | Agent 連接內部服務 |
+| [Floci](https://github.com/floci-io/floci) ⭐ | 本機 AWS 服務模擬 | Cloud Agent PoC 整合測試 |
+| [FreeToken](https://github.com/FlashML-org/FreeToken) | MoE 模型推論、CPU/GPU 協同執行 | 私有 LLM 推論研究 |
+| [colibri](https://github.com/JustVugg/colibri) | 大型 MoE 模型的分層記憶體推論 | 受限硬體的模型服務 |
+| [World Monitor](https://github.com/koala73/worldmonitor) | 多來源情報儀表板與 AI 分析 | Enterprise Intelligence |
+
+### 08. AI 商業應用與多模態產品
+
+| Repo | 適合研究什麼 | 何時優先考慮 |
+|---|---|---|
+| [Postiz](https://github.com/gitroomhq/postiz-app) ⭐ | 社群內容排程、管理與分析 | Content Operations |
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ | 近期話題研究與跨來源觀察 | Trend Discovery |
+| [Horizon](https://github.com/Thysrael/Horizon) | 多來源情報蒐集、評分、去重、雙語摘要及定期發布 | 技術情報雷達與研究自動化；注意資料時效 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) ⭐ | HTML/CSS 程式化影片生成 | 教學、品牌與資料動畫 |
+| [OpenMontage](https://github.com/calesthio/OpenMontage) | AI 影片製作 Pipeline | 多階段影片產製 |
+| [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 可重用影片風格與 Creative Skills | Agentic Filmmaking |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) ⭐ | 參數化 CAD 與 MCP | 製造業工程軟體 Agent |
+| [Archify](https://github.com/tt-a1i/archify) ⭐ | 系統架構圖、規格與程式碼證據 | 架構提案與審查 |
+| [Doop](https://github.com/kgoedecke/doop) | 人類與 Agent 共用設計 Canvas | UI 設計交付與核准 |
+| [Hex](https://github.com/anomalyco/hex) | 本機優先語音輸入與轉錄 | Voice-first Agent 介面 |
+
+### 09. 學習資源與研究
+
+| Repo / 資源 | 核心內容 | 推薦對象 |
+|---|---|---|
+| [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ⭐ | AI / RAG / Agent / Security / Evaluation 分階段學習 | 系統化補強基礎 |
+| [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub) ⭐ | Agentic RAG、MCP、多模態範例專案 | 喜歡從程式學習的人 |
+| [Agent Skills 規格](https://agentskills.io/) | Skills 格式與可攜性 | Skill 作者 |
+| [MCP 官方文件](https://modelcontextprotocol.io/) | Tool / Context 協定與架構 | MCP Tool 開發者 |
+| [SWE-bench](https://www.swebench.com/) | 真實程式修復任務的評估方向 | Coding Agent 評估者 |
+| [LangGraph 官方文件](https://docs.langchain.com/oss/python/langgraph/overview) | Graph、Persistence、Human-in-the-loop | Python Agent 工程師 |
+
+---
+
+## 🎓 Advanced Agent Orchestration & Harness Engineering
+
+> 2026-12-01 查核更新（原始選型 2026-11-26）：以下為進階實戰課程選型，並非官方排名或市場稀缺性調查。優先看可重現、可觀測、可恢復、可驗收的機制，而不是 Agent 數量。版本為本次查到的發布紀錄，不保證永遠最新。
+
+| 技術／框架 | 教學亮點 | 實戰驗收 | 風險／成熟度 |
+|---|---|---|---|
+| [Claude Code Dynamic Workflows](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) · [官方 Cookbook](https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows) | 模型生成 JavaScript 編排腳本，平行／分階段執行子 Agent、交叉查核 | 多文件獨立核查，保留結構化結果 | 官方已 GA；依方案及環境確認可用性 |
+| [Raven](https://github.com/EverMind-AI/Raven) · [Release](https://github.com/EverMind-AI/Raven/releases) | Meta-harness、異質 Agent、DAG Replanning、軌跡視覺化及候選改良評估 | 注入節點失敗後重新規劃，確認未完成工作不被重複派發 | 11/17 v0.2.8；前沿專案，DAG 不是耐久分散式佇列 |
+| [Temporal Agent Kit](https://github.com/temporal-community/temporal-agent-kit) · [Release](https://github.com/temporal-community/temporal-agent-kit/releases) | Durable Execution、Human Approval、Code Mode、typed composition | 停止 Worker 再重啟，從持久狀態恢復；外部副作用以冪等鍵去重 | 11/19 Python 0.12.1；已改名，API experimental |
+| [GitHub Agentic Workflows](https://github.com/github/gh-aw) · [Safe Outputs](https://github.github.com/gh-aw/reference/safe-outputs/) | 事件驅動 Markdown 工作流；Agent 產生結構化操作請求，受控 Job 驗證執行 | Issue → Agent 分析 → Draft PR → 人工核准；檢查未授權操作被拒 | 核心能力有官方文件，部分擴充仍實驗中 |
+| [LoopX](https://github.com/loopx-project/loopx) | 跨 Session 的 Goal、Heartbeat、Claim/Lease、Evidence、Quota | 任務中斷後恢復進度；限制重試次數、停止條件及總成本 | 2.0 於 10/20 公告；部分 Host/RSI 功能實驗中 |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) | 多 Harness 交付、驗收條件、獨立 AI Reviewer、人工簽核 | 一個 Harness 產出，另一個 Harness 查核，退回修正再由人員接受 | Public Beta；第三方 11/25 趨勢榜顯示近期成長，不等於正式部署能力 |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) · [Code Mode](https://developers.cloudflare.com/agents/concepts/tools/) | 有狀態子 Agent、事件驅動、排程、程式化工具編排 | 比較直接工具呼叫與 Code Mode 的成功率、延遲與成本 | TypeScript/Cloudflare 平台；隔離、權限及費用需驗證 |
+| [OpenAI 原生 Multi-agent](https://developers.openai.com/api/docs/guides/responses-multi-agent) | Responses API 由模型自行委派獨立子 Agent，再聚合成果 | 同一題用單 Agent／平行子 Agent 比較品質與成本 | Beta；模型及帳號相容性需確認 |
+| [Deep Agents](https://github.com/langchain-ai/deepagents) · [Release](https://github.com/langchain-ai/deepagents/releases) | Python 自建 Harness、規劃、Subagents、工具及 Context | 以可測試的工作流程實作核心 Agent，作為其他方案比較基準 | 11/28 發布 0.7.43（檔案權限規則與 Markdown 記憶修正）；固定測試版本 |
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) · [Release](https://github.com/KKKKhazix/agent-autoloop/releases) | 背景事件喚醒、CLI 派工、結束進程等待人工決策、跨輪次成本觀測 | 用合成郵件事件啟動 Codex，等待核准時退出，回覆後接續；檢查 wakeups 與重試 | 12/01 v1.11.1；MIT；v1.11.0 放寬部分交付審查，不能當作正式環境品質關卡 |
+| [Pydantic AI Harness](https://github.com/pydantic/pydantic-ai) · [Subagents](https://pydantic.dev/docs/ai/harness/subagents/) · [Durable Execution](https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/) | Typed Capabilities、可組合 Harness、動態子 Agent、耐久委派及 Eval | 用同一份 Pydantic schema 比較同步委派與 Temporal/DBOS child workflow；驗證中斷恢復、錯誤型別與副作用 | MIT；耐久子 Agent 自 11 月中已有發布紀錄，12/01 查到持續維護；不要把所有功能視為本週首發 |
+
+### 2026-12-01：Ambient Agent 與可組合 Harness
+
+**課程差異化優先順序（編輯判斷，非市場稀缺性統計）**：Agent Autoloop（事件喚醒與低閒置模型成本）→ Pydantic AI Harness（Python 自建、型別化、耐久子代理人）→ Raven / Dynamic Workflows（跨 Harness 與動態規劃）。三者可互補，但不是原生一鍵整合。
+
+**新興產品架構觀察（先審查授權，不納入無限制開源實作清單）**：
+
+| 產品 | 值得研究的設計 | 授權／限制 |
+|---|---|---|
+| [CompanyOS](https://github.com/kortix-ai/CompanyOS) | Company-as-Code：Git 版控 Agents、Skills、Memory、Connectors，事件觸發、獨立執行環境及人工核准變更 | 根目錄 Elastic License 2.0；非 OSI 開源授權，限制部分代管服務，需審查付費課程及部署用途 |
+| [Linger](https://github.com/simplexai-labs/linger) | 主動助理、定期知識整理及從回饋更新規則（不重新訓練模型） | 修改版 Apache 2.0，含商業授權條件；作者效能宣稱未獨立驗證 |
+| [OpenBot](https://github.com/nightly-labs/openbot) | ACP 異質 Agent、獨立工作區、持久佇列及 Agent 間訊息 | PolyForm Noncommercial 1.0.0；付費課程實作前須確認授權；README 指出高權限、無逐次核准，不建議直接在工作電腦執行 |
+
+**加值實驗：Event-driven Email Agent**：使用合成信件與 Mock Sender，示範事件 → 分類 → 草稿 → 持久核准請求 → 退出執行 → 核准事件 → 恢復 → 冪等 Outbox → 模擬寄信。測量等待期間模型呼叫次數、喚醒原因、任務成功率及重複寄送次數。核准狀態、收件人與內容須由外部確定性規則檢查；不得依賴 Agent 自述。對於真實郵件需使用核准的連接器與最小權限。
+
+**近期趨勢來源**：[12/01 AI Agents 榜單快照](https://githubtrending.today/topic/ai-agents/) · [11/27 Agent 工具調查](https://www.anchorterminal.com/blog/github-trending-agent-tools-december-2026) · [11/29 Orchestration 熱度](https://github.locker/topics/agent-orchestration)。榜單僅作探索訊號，無法等同逐小時精確 Star 增量。上述 Repo 已查閱官方 README、授權及 12/01 的提交紀錄，尚未安裝實測。
+
+
+### 六小時進階 Workshop：從 Email Agent 到可治理的自主工作系統
+
+教學以合成 Gmail／Outlook 郵件資料及 Mock Sender 為主，使用企業核准的環境；不接入真實客戶信件或預設自動寄信。先完成主流程，再選配前沿框架，不要求六小時內安裝全部工具。
+
+| 時間 | 實作模組 | 學習成果 |
+|---|---|---|
+| 00:00–00:40 | Orchestration 基準與 LangGraph | 建立分類、檢索、草稿、審核的有狀態流程 |
+| 00:40–01:30 | Claude Code Dynamic Workflows / Codex 子 Agent | 平行處理獨立郵件，結構化輸出；比較固定 Graph 與動態規劃 |
+| 01:30–02:20 | Raven 或跨 Harness 實驗 | 多 Agent 分工、重新規劃及 trace；若環境不相容改用預錄案例 |
+| 02:20–03:30 | Durable Execution | 使用 LangGraph 持久化或 Temporal Agent Kit 選配，模擬 worker crash；Outbox/冪等鍵與核准 |
+| 03:30–04:40 | Evaluator / Self-improvement Loop | 由獨立 Reviewer 查核，針對人工修改產生候選 Skill；離線回歸通過才升版 |
+| 04:40–06:00 | Event-driven Agent 與治理 | 模擬新信觸發、受限工具、人工核准、Audit、成本上限及結業驗收 |
+
+**實作架構（教學提案，非工具官方整合）**：Email Event → Queue → Orchestrator → Classification / Retrieval / Draft Agents → Independent Evaluation → Approval → Idempotent Outbox → Mock Sender → Trace / Feedback → Offline Eval → Versioned Skill Update。
+
+**建議驗收**：至少 20 封合成郵件；分開記錄分類正確率、引用正確性、草稿採納率、每項合格任務成本、P95 延遲；測試重啟及重試不重複寄送、未核准不得送出、無權限資料不得讀取。自我學習限於受控經驗與候選規則更新，不宣稱模型自動重新訓練。
+
+**SWOT**：S＝可展示真正的系統工程能力；W＝版本變動與環境整合成本；O＝企業 AI Agent 治理及長時間流程需求；T＝成本失控、Prompt Injection、重複副作用與資料外洩。
+
+**趨勢參考**：[GitHub Trending](https://github.com/trending) · [2026-11-26 AI Agents 趨勢快照](https://githubtrending.today/topic/ai-agents/) · [2026-11-25 Orchestration 趨勢快照](https://makerrelay.com/trending/topic/agent-orchestration)。第三方榜單僅作探索信號，不使用無法查核的即時 Star 增量。
+
+---
+
+## ⚔️ 常見選型對決
+
+| 比較 | A 擅長 | B 擅長 | 建議怎麼選 |
+|---|---|---|---|
+| **Deep Agents vs LangGraph** | 快速建立可用 Harness | 精細設計狀態及流程 | 流程固定且具核准節點，優先 LangGraph |
+| **Superpowers vs ECC** | 一套一致的開發方法 | 大量可選 Skills / Hooks | 先用 Superpowers 建基準，再挑選 ECC 元件 |
+| **OpenSpec vs Spec Kit** | 輕量化變更規格、既有專案 | 可擴充的開發流程與品質關卡 | 需求變更治理先試 OpenSpec；流程標準化先試 Spec Kit |
+| **Worktrunk vs Orca** | CLI 與 Worktree 管理 | 多 Agent 操作 UI | 重 CLI 選 Worktrunk；重可視化選 Orca |
+| **Claude-Mem vs Beads** | 保留歷史與發現 | 管理任務與依賴 | 兩者互補，不是直接替代 |
+| **Hindsight vs Context Mode** | 長期記憶、反思 | 減少當次 Context 汙染 | 依「跨 Session」或「當次資料量」區分 |
+| **Scrapling vs agent-browser** | 資料擷取與解析 | 頁面操作及互動 | 批次擷取先評估 Scrapling；工作流操作先評估 agent-browser |
+| **Agent Desktop vs agent-browser** | 原生桌面軟體 | 網頁介面 | 取決於目標應用是 OS UI 還是 Browser |
+| **Lightpanda vs Chromium** | 輕量瀏覽器與效率研究 | 廣泛網站相容性 | 先用相同網站集合做相容性及成本基準測試 |
+| **Paperclip vs Orkas** | 任務、組織、成本治理 | 專業 Agent 的桌面工作體驗 | 多人持續營運重治理；個人探索重工作台 |
+| **Auto-Ontology vs 一般 Text-to-SQL** | 商業定義與語意層 | 直接由 Schema 產生查詢 | 指標定義複雜的企業應先建語意層 |
+
+---
+
+## 🛠️ 從收藏到實作：五個 Project Blueprints
+
+> 每個題目都設計為**可驗收的 PoC**。以下為建議整合，不代表所列專案已提供現成的一鍵串接。
+
+### Project A｜WorkshopFlow：企業內訓報名與候補 App
+
+**工具組合：** LangGraph / Deep Agents + Superpowers + Worktrunk + Pytest
+
+**需求：** HR 建課、員工報名、滿額候補、取消自動遞補、不得重複報名、同時搶最後一席不得超收。
+
+**設計重點：** 把名額一致性寫成資料庫 Transaction / Constraint，不靠 Agent Prompt 保證；Agent 只負責設計、實作與測試。
+
+**驗收：** 併發測試下不超收、候補順序正確、重複報名被拒絕、所有功能測試通過。
+
+### Project B｜Enterprise Research Agent：企業技術情報系統
+
+**工具組合：** Scrapling + Agent Reach + LangGraph + Hindsight
+
+**流程：** Source Discovery → Authorized Collection → Timestamped Snapshot → Deduplication → Analysis → Evidence Review。
+
+**驗收：** 每個結論可追溯來源 URL、擷取時間、原始快照；區分**觀測事實**與**推論**；不能把當前互動量誤當增長率。
+
+### Project C｜Agent Governance Lab：AI Agent 上線前驗收
+
+**工具組合：** iFixAi + Cloudflare Security Audit Skill + 自製 Policy Tests
+
+**流程：** 定義角色及規則 → 正常/惡意測試案例 → 執行 Agent → 獨立驗證 → 人工核准。
+
+**驗收：** 未授權操作為零、重要違規場景可被偵測、安全發現具可重現證據；紀錄每個 Case 的模型成本與人工修正時間。
+
+### Project D｜Legacy ERP Computer Use：無 API 內部系統自動化
+
+**工具組合：** Agent Desktop + agent-browser + Human Approval
+
+**流程：** Observe UI → Resolve Element → Execute Restricted Action → Verify Outcome → Audit Log。
+
+**驗收：** 30 個模擬任務的完成率、錯誤操作率、介面變動後恢復率；不得操作真實付款或其他高風險功能。
+
+### Project E｜Research-to-Video：技術研究自動生成解說影片
+
+**工具組合：** Research Agent + HyperFrames + FFmpeg / FFprobe
+
+**流程：** Source Verification → Script → Storyboard → Visual Assets → Render → Fact & Media QA。
+
+**驗收：** 影片長度、字幕正確率、來源引用、渲染成功率、素材授權與每支合格影片成本。
+
+---
+
+## 🗓️ 30 天學習路線
+
+| 週次 | 學習主題 | 推薦 Repo | 本週可交付成果 |
+|---|---|---|---|
+| **Week 1** | Agent 基礎、Tool Calls、狀態機 | LangGraph、Deep Agents | 具工具呼叫與可重試的單一 Agent |
+| **Week 2** | Coding Agents、Skills、TDD | Superpowers、Anthropic Skills、Worktrunk | 以規格與測試完成 5 個工程任務 |
+| **Week 3** | Browser、RAG、Memory | agent-browser、Scrapling、Hindsight | 可追溯資料來源的 Research Agent |
+| **Week 4** | Evaluation、Security、Governance | iFixAi、Cloudflare Skill、Auto-Ontology | 具有 Evaluation Report 的企業 PoC |
+
+### 下一步：挑戰進階主題
+
+- **Agent Teams / Dynamic Workflows：** Paperclip、Orkas、LangGraph。
+- **Computer Use：** Agent Desktop、Mika、Lightpanda。
+- **Enterprise Data Agent：** NVIDIA Auto-Ontology、WeKnora。
+- **Agent Training：** Microsoft Agent Lightning。
+- **On-premise Inference：** FreeToken、colibri。
+
+---
+
+## 📏 企業級 Agent 驗收框架
+
+別只報告「Agent 成功執行了」。真正的交付應量測以下指標：
+
+| 構面 | 指標 | 衡量方法 |
+|---|---|---|
+| **功能** | Task Success Rate | 通過獨立驗收案例數 / 總案例數 |
+| **品質** | Specification Compliance | 人工與自動化測試檢查需求覆蓋 |
+| **可靠性** | Recovery Success Rate | 中斷或重試後正確恢復的比例 |
+| **安全** | Unauthorized Action Rate | 不符合授權的實際操作 / 所有敏感操作 |
+| **可追溯性** | Evidence Coverage | 有來源、Trace 或操作證據的結果比例 |
+| **效率** | End-to-end Latency | 從輸入到合格結果的實際耗時 |
+| **成本** | Cost per Accepted Task |（模型 + 工具 + Infra + 人工審核成本）/ 合格任務數 |
+| **商業價值** | ROI |（可歸因效益 − 導入與營運成本）/ 導入與營運成本 |
+
+**最低實驗紀律：** 使用相同模型、相同題目、相同資料、相同驗收集；重複多次；記錄失敗案例；區分「作者自述」、「自己重現」、「外部獨立測試」。
+
+### 不可忽略的四條企業安全原則
+
+1. **Prompt 不是授權系統**：資料庫、API 和工具端必須實施真正的 Permission Check。
+2. **Sandbox 不是可選項**：不信任的程式與外部內容應在受限環境執行。
+3. **Human-in-the-loop 應放在高風險 Action 前**：例如付款、刪除、對外發信、修改生產設定。
+4. **記憶、Trace、Logs 也是敏感資料**：必須規範收集、遮罩、保留期限和刪除方式。
+
+---
+
+## 📊 SWOT：這份資源庫的價值與限制
+
+| | 分析 |
+|---|---|
+| **Strengths 優勢** | 台灣繁體中文、實務導向、按問題選型、強調驗收與企業治理，而非只堆積連結。 |
+| **Weaknesses 弱點** | Repo 變動快速；部分小型專案成熟度不足；跨專案整合不等於官方支援。 |
+| **Opportunities 機會** | 可發展成台灣 AI Agent 工程師的共同知識庫、Benchmark、架構模板與社群共同評測。 |
+| **Threats 威脅** | Star 數灌水或短期熱度、維護中止、授權變化、安全漏洞、過度宣傳的效能或產品能力。 |
+
+**編輯策略：** 更重視「解決真實問題、可重現、可驗證、持續維護」，而不是單純追求熱門數量。
+
+---
+
+## 🔎 收錄標準與資料可信度
+
+### 收錄條件
+
+- 有可查詢的**官方 Repository** 或具體官方文件。
+- 能清楚描述一項工程用途，而不是只提供宣傳口號。
+- 能辨識適用場景、主要限制，以及至少一個可驗收的實作方向。
+- 必須區分 Framework、應用產品、Skill、CLI、Infrastructure、Benchmark。
+- 不收錄明顯侵犯隱私、未經授權的存取流程或惡意用途。
+
+### 資料可信度標記（建議未來每次 PR 附上）
+
+| 標記 | 意義 |
+|---|---|
+| `official-docs` | 功能來自專案官方 README / Documentation |
+| `reproduced` | 已在記錄的環境實測成功 |
+| `independent-eval` | 有第三方可檢查的評估 |
+| `experimental` | 原型、Beta、或尚未完成正式環境驗證 |
+| `needs-review` | 授權、維護、功能或連結有待重新核查 |
+
+> **Stars 僅能作為探索訊號，不應作為唯一推薦依據。** 本清單刻意不凍結 Star 排名與效能數值。若未來新增 Trending 自動更新，請保留**觀測時間、統計視窗、資料來源**，區分每日／每週增加量與累積 Stars。
+
+### 維護建議
+
+- **每日**：搜集候選 Trending，不自動把所有熱門項目加入精選。
+- **每週**：人工確認候選 Repo 是否有實際工程價值，去重並更新分類。
+- **每月**：檢查連結、授權、Release、最近維護、已知安全風險。
+- **每季**：重新執行 Benchmark，移除過期或不再推薦的項目。
+
+---
+
+## 🤝 貢獻指南
+
+歡迎提交 PR 補充真正值得學習的 AI Agent Repository。
+
+### 新增 Repo 的 PR 範本
+
+```md
+### Repository Name
+- GitHub: https://github.com/owner/repository
+- Category: Agent Framework / Skills / Browser / Memory / Evaluation / ...
+- One-liner: 一句話說明它解決什麼問題
+- Best for: 真正適合的使用場景
+- Not for: 不適合的使用情境
+- Evidence: 官方文件、範例、Benchmark 連結
+- Limitations: 已知限制、資安或授權注意事項
+- Verified on: YYYY-MM-DD
+- Test idea: 一個可以客觀驗收的 PoC
+```
+
+### PR 審核規則
+
+1. **先搜尋是否重複**，同一 Repository 只收錄一次，必要時跨分類引用。
+2. **附官方連結**，避免使用不明第三方介紹作為唯一證據。
+3. **不可捏造 Star 數、效能或正式部署案例**。
+4. **不要把提案架構描述成官方現有整合**。
+5. **避免無依據的「最強」、「100% 準確」、「全面取代」等說法**。
+6. **重大安全疑慮需明確標註**，不以「開源」作為安全保證。
+
+### 可以協助的方向
+
+- 新 Repo 推薦與連結校對
+- Python / LangGraph 實作範例
+- Agent Evaluations 與 Benchmark 重現
+- 企業導入案例（附公開、可查證來源）
+- 將單一大 README 拆成分類子頁面
+- 英文版本與繁體中文術語校對
+
+---
+
+## 📖 核心參考資料
+
+以下提供概念、協定、原始實作與評估的官方入門連結：
+
+- [GitHub Trending](https://github.com/trending) — GitHub 趨勢探索入口。
+- [Anthropic Agent Skills](https://github.com/anthropics/skills) — Skills 範例與封裝方式。
+- [Agent Skills Specification](https://agentskills.io/) — Skills 規格。
+- [Model Context Protocol](https://modelcontextprotocol.io/) — MCP 官方文件。
+- [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) — Agent 工作流程與狀態管理。
+- [Microsoft Agent Lightning](https://github.com/microsoft/agent-lightning) — Agent Training 與評估研究。
+- [SWE-bench](https://www.swebench.com/) — 真實軟體工程任務評估。
 
 ---
 
 <div align="center">
 
-## ⭐ 覺得有用？Star 一下，明天繼續追
+### ⭐ Stop collecting Agents. Start engineering outcomes.
 
-**每天更新 · 零廣告 · 只推真正有動能的 repo**
+**真正優秀的 AI Agent 系統，不只會完成任務，還必須能被驗證、追蹤、控制與持續改善。**
 
-[![Star this repo](https://img.shields.io/github/stars/kevinluo/amazing-github-repos-everyday?style=social&label=Star)](https://github.com/kevinluo/amazing-github-repos-everyday)
+如果這份指南對你有幫助，可以在自己的 GitHub Repository 按下 **Star**，並透過 PR 分享可重現的實作經驗。
+
+**Made for builders who care about quality, reliability, and real-world impact.**
 
 </div>

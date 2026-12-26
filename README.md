@@ -34,7 +34,7 @@
 
 ## 📑 目錄
 
-- [🎓 Google AI Agent 生態系課程教材庫（22 篇）](#-google-ai-agent-生態系課程教材庫22-篇)
+- [🎓 Google AI Agent 生態系課程教材庫（24 篇）](#-google-ai-agent-生態系課程教材庫24-篇)
 - [🏆 編輯精選：從這裡開始](#-編輯精選從這裡開始)
 - [🧭 30 秒選型指南](#-30-秒選型指南)
 - [🗺️ AI Agent 技術地圖](#-ai-agent-技術地圖)
@@ -60,9 +60,9 @@
 
 ---
 
-## 🎓 Google AI Agent 生態系課程教材庫（22 篇）
+## 🎓 Google AI Agent 生態系課程教材庫（24 篇）
 
-> **最後更新：2026-12-26。** 依 **M1–M5 五大模組**交替收錄 **YouTube 實作教學** 與 **Google Developers Blog / LinkedIn 技術長文**，每篇為獨立 Markdown 教材筆記（含原始連結、核心痛點、技術重點、企業 Demo 切角與討論題）。完整模組總覽、2026 更名對照與候補清單請見 [google-ai-agent-course/README.md](./google-ai-agent-course/README.md)。
+> **最後更新：2026-12-26。** 依 **M1–M5 五大模組**交替收錄 **YouTube 實作教學** 與 **Google Developers Blog / LinkedIn 技術長文**，每篇為獨立 Markdown 教材筆記（含原始連結、核心痛點、技術重點、企業 Demo 切角與討論題）。完整模組總覽、2026 更名對照與候補清單請見 [google-ai-agent-course/README.md](./google-ai-agent-course/README.md)（含 [最新完整版 Word 彙整檔](./google-ai-agent-course/Google_AI_Agent_生態系教材彙整_最新完整版.docx)）。
 
 | # | 輪次 / 模組 | 來源 / 日期 | 教材筆記 |
 | :--- | :--- | :--- | :--- |
@@ -88,6 +88,8 @@
 | 20 | 第 4 輪 · M5 | Blog · 2026-11-20 | [內部 Cloud Run MCP 安全連線至 Gemini Enterprise](./google-ai-agent-course/20_M5_2026-11-20_internal-cloud-run-mcp-gemini-enterprise.md) |
 | 21 | 第 5 輪 · M1 | YouTube · 2026-12-18 | [Gemini Computer Use on Mac 免費實測](./google-ai-agent-course/21_M1_2026-12-18_gemini-computer-use-mac-free.md) |
 | 22 | 第 5 輪 · M2 | Blog · 2026-11-17 | [Google AI Studio 建置全端原生 Android App](./google-ai-agent-course/22_M2_2026-11-17_google-ai-studio-android-fullstack.md) |
+| 23 | 第 5 輪 · M3 | YouTube · 2026-06-05 | [用 Antigravity 2.0 與 Agents CLI 自動化完整 ADLC](./google-ai-agent-course/23_M3_2026-06-05_antigravity-2-adlc-automation.md) |
+| 24 | 第 5 輪 · M4 | Blog · 2026-12-22 | [Google 資料中心供應鏈 AI 平台：ADK 與 Remote MCP](./google-ai-agent-course/24_M4_2026-12-22_data-center-supply-chain-adk-mcp.md) |
 
 ## 🏆 編輯精選：從這裡開始
 

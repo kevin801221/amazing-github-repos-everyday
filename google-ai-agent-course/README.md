@@ -1,18 +1,18 @@
-# 🎓 Google AI Agent 生態系課程教材庫（22 篇）
+# 🎓 Google AI Agent 生態系課程教材庫（24 篇）
 
 [⬅ 返回 Awesome AI Agent Engineering 首頁](../README.md)
 
-本資料夾收錄 **Google AI Agent 生態系**課程截至 **2026-12-26** 的 **22 篇**精選繁體中文教材筆記，依 **M1–M5 五大模組**輪替收錄，並在 **YouTube 實作教學** 與 **LinkedIn / Google Developers Blog 公開技術長文** 之間交替，每一篇皆經硬去重與語意去重評估。
+本資料夾收錄 **Google AI Agent 生態系**課程截至 **2026-12-26** 的 **24 篇**精選繁體中文教材筆記，依 **M1–M5 五大模組**輪替收錄，並在 **YouTube 實作教學** 與 **LinkedIn / Google Developers Blog 公開技術長文** 之間交替，每一篇皆經硬去重與語意去重評估。
 
-## 📚 模組分區（共 22 篇）
+## 📚 模組分區（共 24 篇）
 
 - **M1 個人終端與遠端操作（5 篇）**：Gemini Agent 跨終端、Google AI Edge Gallery、Antigravity 手機 App、LiteRT 桌面加速器、Gemini Computer Use on Mac
 - **M2 應用層與快速原型（5 篇）**：Google AI Studio、n8n + Gemini API、輕量分類器路由、AI Studio + Firebase、AI Studio 全端原生 Android App
-- **M3 代理開發框架（4 篇）**：Google ADK 2.0 Graph Workflows、`google/adk-recipes`、Antigravity CLI（`agy`）、ADK 串流語音代理（`run_live`）
-- **M4 多代理協作協定（4 篇）**：A2A 呼叫 Gemini Enterprise、MCP + ADK + BigQuery、ARD 與 AI Catalog、當 A2A 遇上 MCP（ducktAIpe）
+- **M3 代理開發框架（5 篇）**：Google ADK 2.0 Graph Workflows、`google/adk-recipes`、Antigravity CLI（`agy`）、ADK 串流語音代理（`run_live`）、Antigravity 2.0 + Agents CLI 完整 ADLC
+- **M4 多代理協作協定（5 篇）**：A2A 呼叫 Gemini Enterprise、MCP + ADK + BigQuery、ARD 與 AI Catalog、當 A2A 遇上 MCP（ducktAIpe）、資料中心供應鏈 ADK + Remote MCP
 - **M5 雲端正式部署與治理（4 篇）**：Cloud Run 部署、Agent Anomaly Detection、Gemini Enterprise Agent Platform、內部 Cloud Run MCP 私網安全連線
 
-## 📑 教材總索引（22 篇）
+## 📑 教材總索引（24 篇）
 
 | # | 輪次 / 模組 | 來源 / 日期 | 教材筆記（Markdown） | 原始來源 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -38,6 +38,8 @@
 | 20 | 第 4 輪 · M5 | Blog · 2026-11-20 | [內部 Cloud Run MCP 安全連線至 Gemini Enterprise](./20_M5_2026-11-20_internal-cloud-run-mcp-gemini-enterprise.md) | [原始連結](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/) |
 | 21 | 第 5 輪 · M1 | YouTube · 2026-12-18 | [Gemini Computer Use on Mac 免費實測](./21_M1_2026-12-18_gemini-computer-use-mac-free.md) | [原始連結](https://www.youtube.com/watch?v=IweAbtLMtGc) |
 | 22 | 第 5 輪 · M2 | Blog · 2026-11-17 | [Google AI Studio 建置全端原生 Android App](./22_M2_2026-11-17_google-ai-studio-android-fullstack.md) | [原始連結](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/) |
+| 23 | 第 5 輪 · M3 | YouTube · 2026-06-05 | [用 Antigravity 2.0 與 Agents CLI 自動化完整 ADLC](./23_M3_2026-06-05_antigravity-2-adlc-automation.md) | [原始連結](https://www.youtube.com/watch?v=lB96_tdvdow) |
+| 24 | 第 5 輪 · M4 | Blog · 2026-12-22 | [Google 資料中心供應鏈 AI 平台：ADK 與 Remote MCP](./24_M4_2026-12-22_data-center-supply-chain-adk-mcp.md) | [原始連結](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) |
 
 ## 1.2 2026 生態系重要更名與演進對照
 

@@ -34,6 +34,7 @@
 
 ## 📑 目錄
 
+- [🎓 Google AI Agent 生態系課程教材庫（22 篇）](#-google-ai-agent-生態系課程教材庫22-篇)
 - [🏆 編輯精選：從這裡開始](#-編輯精選從這裡開始)
 - [🧭 30 秒選型指南](#-30-秒選型指南)
 - [🗺️ AI Agent 技術地圖](#-ai-agent-技術地圖)
@@ -58,6 +59,35 @@
 - [📖 核心參考資料](#-核心參考資料)
 
 ---
+
+## 🎓 Google AI Agent 生態系課程教材庫（22 篇）
+
+> **最後更新：2026-12-26。** 依 **M1–M5 五大模組**交替收錄 **YouTube 實作教學** 與 **Google Developers Blog / LinkedIn 技術長文**，每篇為獨立 Markdown 教材筆記（含原始連結、核心痛點、技術重點、企業 Demo 切角與討論題）。完整模組總覽、2026 更名對照與候補清單請見 [google-ai-agent-course/README.md](./google-ai-agent-course/README.md)。
+
+| # | 輪次 / 模組 | 來源 / 日期 | 教材筆記 |
+| :--- | :--- | :--- | :--- |
+| 01 | 第 1 輪 · M1 | YouTube · 2026-10-10 | [Inside the Gemini Agent：跨終端雲端代理](./google-ai-agent-course/01_M1_2026-10-10_inside-the-gemini-agent.md) |
+| 02 | 第 1 輪 · M2 | Blog · 2026-12-15 | [Google AI Studio 免費發布與資料分析](./google-ai-agent-course/02_M2_2026-12-15_google-ai-studio-publish-and-analytics.md) |
+| 03 | 第 1 輪 · M3 | YouTube · 2026-12-19 | [Google ADK 2.0 Graph Workflows 實戰](./google-ai-agent-course/03_M3_2026-12-19_google-adk-2-graph-workflows.md) |
+| 04 | 第 1 輪 · M4 | Blog · 2026-12-17 | [以 A2A 呼叫 Gemini Enterprise 代理](./google-ai-agent-course/04_M4_2026-12-17_gemini-enterprise-a2a-proxy.md) |
+| 05 | 第 1 輪 · M5 | YouTube · 2026-11-30 | [Deploy ADK to Cloud Run 避坑](./google-ai-agent-course/05_M5_2026-11-30_deploy-adk-to-cloud-run.md) |
+| 06 | 第 2 輪 · M1 | Blog · 2026-12-08 | [Google AI Edge Gallery 地端結構化決策](./google-ai-agent-course/06_M1_2026-12-08_google-ai-edge-gallery-decisions-api.md) |
+| 07 | 第 2 輪 · M2 | YouTube · 2026-12-01 | [n8n Agents 搭配免費 Gemini API 避坑](./google-ai-agent-course/07_M2_2026-12-01_n8n-agents-free-gemini-api.md) |
+| 08 | 第 2 輪 · M3 | Blog · 2026-10-15 | [google/adk-recipes 三層式 Repo 導覽](./google-ai-agent-course/08_M3_2026-10-15_google-adk-recipes-tour.md) |
+| 09 | 第 2 輪 · M4 | YouTube · 2026-06-02 | [MCP + ADK + BigQuery 自動化接案](./google-ai-agent-course/09_M4_2026-06-02_mcp-adk-bigquery-project-intake.md) |
+| 10 | 第 2 輪 · M5 | Blog · 2026-12-03 | [Agent Anomaly Detection 異常偵測](./google-ai-agent-course/10_M5_2026-12-03_agent-anomaly-detection.md) |
+| 11 | 第 3 輪 · M1 | YT Shorts · 2026-12-23 | [Google Antigravity 手機 App 派工實作](./google-ai-agent-course/11_M1_2026-12-23_google-antigravity-mobile-app.md) |
+| 12 | 第 3 輪 · M2 | Blog · 2026-11-03 | [用輕量分類器路由 Gemini 與思考層級](./google-ai-agent-course/12_M2_2026-11-03_cheap-classifiers-route-gemini-thinking.md) |
+| 13 | 第 3 輪 · M3 | YT Shorts · 2026-12-01 | [Antigravity CLI（agy）入門教學](./google-ai-agent-course/13_M3_2026-12-01_antigravity-cli-agy-tutorial.md) |
+| 14 | 第 3 輪 · M4 | Blog · 2026-12-14 | [ARD 與 AI Catalog 信任探索標準](./google-ai-agent-course/14_M4_2026-12-14_ard-and-ai-catalog-discovery.md) |
+| 15 | 第 3 輪 · M5 | YouTube · 2026-11-29 | [Gemini Enterprise Agent Platform 全景](./google-ai-agent-course/15_M5_2026-11-29_gemini-enterprise-agent-platform-tour.md) |
+| 16 | 第 4 輪 · M1 | Blog · 2026-12-17 | [LiteRT 桌面端三大硬體加速器實測](./google-ai-agent-course/16_M1_2026-12-17_gemma-4-desktop-litert-accelerators.md) |
+| 17 | 第 4 輪 · M2 | YouTube · 2026-09-29 | [Google AI Studio 端到端實作（含 Firebase）](./google-ai-agent-course/17_M2_2026-09-29_google-ai-studio-beginner-tutorial-firebase.md) |
+| 18 | 第 4 輪 · M3 | Blog · 2026-10-19 | [ADK 串流工具與非阻塞語音代理](./google-ai-agent-course/18_M3_2026-10-19_adk-streaming-voice-agent.md) |
+| 19 | 第 4 輪 · M4 | YouTube · 2026-11-02 | [當 A2A 遇上 MCP：開源多代理互通實戰（ducktAIpe）](./google-ai-agent-course/19_M4_2026-11-02_when-a2a-meets-mcp-ducktaipe.md) |
+| 20 | 第 4 輪 · M5 | Blog · 2026-11-20 | [內部 Cloud Run MCP 安全連線至 Gemini Enterprise](./google-ai-agent-course/20_M5_2026-11-20_internal-cloud-run-mcp-gemini-enterprise.md) |
+| 21 | 第 5 輪 · M1 | YouTube · 2026-12-18 | [Gemini Computer Use on Mac 免費實測](./google-ai-agent-course/21_M1_2026-12-18_gemini-computer-use-mac-free.md) |
+| 22 | 第 5 輪 · M2 | Blog · 2026-11-17 | [Google AI Studio 建置全端原生 Android App](./google-ai-agent-course/22_M2_2026-11-17_google-ai-studio-android-fullstack.md) |
 
 ## 🏆 編輯精選：從這裡開始
 

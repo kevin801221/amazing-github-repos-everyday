@@ -278,7 +278,7 @@
 
 ## 🎓 Google AI Agent 生態系課程教材庫（24 篇）
 
-> **最後更新：2026-12-26。** 依 **M1–M5 五大模組**交替收錄 **YouTube 實作教學** 與 **Google Developers Blog / LinkedIn 技術長文**，每篇為獨立 Markdown 教材筆記（含原始連結、核心痛點、技術重點、企業 Demo 切角與討論題）。完整模組總覽、2026 更名對照與候補清單請見 [google-ai-agent-course/README.md](./google-ai-agent-course/README.md)（含 [最新完整版 Word 彙整檔](./google-ai-agent-course/Google_AI_Agent_生態系教材彙整_最新完整版.docx)）。
+> **最後更新：2026-12-26。** 依 **M1–M5 五大模組**交替收錄 **YouTube 實作教學** 與 **Google Developers Blog / LinkedIn 技術長文**，每篇都有重點結論、深入解析、架構圖、動手練習、排查表與自我檢核。**第一次來請先看[課程總索引](./google-ai-agent-course/README.md)**，內含依角色安排的學習路線、整合專題、選型對照與更名對照。（[Word 彙整檔](./google-ai-agent-course/Google_AI_Agent_生態系教材彙整_最新完整版.docx)是擴充前的版本，請以 Markdown 為準。）
 
 | # | 輪次 / 模組 | 來源 / 日期 | 教材筆記 |
 | :--- | :--- | :--- | :--- |

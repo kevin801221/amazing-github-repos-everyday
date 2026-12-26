@@ -4,9 +4,9 @@
 
 ### 每天 5 分鐘，追蹤正在爆紅的 AI / LLM / Agent 開源專案
 
-[![Daily Update](https://img.shields.io/badge/更新頻率-每日-brightgreen?style=for-the-badge)](./ai-repos-2026-12-25.md)
+[![Daily Update](https://img.shields.io/badge/更新頻率-每日-brightgreen?style=for-the-badge)](./ai-repos-2026-12-26.md)
 [![Focus](https://img.shields.io/badge/聚焦-AI%20%2F%20LLM%20%2F%20Agent-blue?style=for-the-badge)](https://github.com/topics/ai)
-[![Latest](https://img.shields.io/badge/最新報告-2026--12--25-orange?style=for-the-badge)](./ai-repos-2026-12-25.md)
+[![Latest](https://img.shields.io/badge/最新報告-2026--12--26-orange?style=for-the-badge)](./ai-repos-2026-12-26.md)
 
 **跨日去重整理：同一個 GitHub repo 只在主索引保留一次，完整日報仍保留原始排序。**
 
@@ -22,9 +22,9 @@
 
 | 日期 | 最值得點開的主題 | 一句話亮點 | 完整文章 |
 |:---:|:---|:---|:---:|
+| **12-26** | **NVIDIA 開源 NOCA：電腦操作 AI 補上安全護欄** | 新增 `NVIDIA/NOCA`（9k+ 星，Apache 2.0）；並更新 `cursor/plugins` 與 `HKUDS/DeepTutor` 最新星數。 | [看今日速報 →](./ai-repos-2026-12-26.md) |
 | **12-25** | **12 月精選 51 個熱門 AI Agent 專案特輯** | 彙整 12/14–12/25 每五小時追蹤成果：多代理控制平面、仿生記憶與 Agent Skills 爆發。 | [看 12 月特輯 →](./ai-repos-2026-12-25.md) |
 | **07-26** | **AI 手寫畫布一天暴增 280 星** | penecho 持續加速；聊天框之外的人機協作，正成為最有話題的新方向。 | [看今日速報 →](./ai-repos-2026-07-26.md) |
-| **07-25** | **11 天突破 1,300 星的 AI 手寫畫布** | penecho 證明聊天框不是唯一答案；open-kritt 也把多 Agent 帶進漏洞搜尋。 | [看成長故事 →](./ai-repos-2026-07-25.md) |
 
 ---
 
@@ -54,11 +54,12 @@
 
 ## 📌 去重總索引
 
-> 更新至：**2026-12-25** · 已整合 **21 份報告** · 共 **92 個不重複 repo**<br>
+> 更新至：**2026-12-26** · 已整合 **22 份報告** · 共 **93 個不重複 repo**<br>
 > 星數採各 repo 在報告中最後一次出現的觀測值；「首次收錄」代表第一次進入本專案日報的日期。
 
 | 首次收錄 | 最後觀測 | Repo | ⭐ 最新觀測 | 一句話看懂 |
 |:---|:---|:---|---:|:---|
+| 2026-12-26 | 2026-12-26 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 9,000+ | NVIDIA Labs 開源電腦操作 AI 代理框架，透過 OpenShell 沙盒與模型外五道安全檢查操作無 API 軟體與瀏覽器。 |
 | 2026-12-25 | 2026-12-25 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 111,000 | 桌機＋手機遠端控制 Claude Code／Codex，支援每對話獨立 Git Worktree 與 MCP。 |
 | 2026-12-25 | 2026-12-25 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 26,900 | 12/11 GitHub Trending 總榜第 1 名；串接 LINE、Slack、Discord、Dify、n8n 與 MCP。 |
 | 2026-12-17 | 2026-12-25 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,800 | AI Agent 網頁知識基礎設施，支援 Firecrawl Local、Alexandria 與官方 MCP Server。 |
@@ -69,7 +70,7 @@
 | 2026-12-24 | 2026-12-24 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 14,800 | ICM 資料夾即代理架構技能，用編號目錄、`CONTEXT.md` 與 `check.md` 取代編排碼。 |
 | 2026-12-23 | 2026-12-23 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 75,900 | 四層仿生記憶架構（World facts／Experiences／Observations／Mental models），MCP 原生。 |
 | 2026-12-23 | 2026-12-23 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 40,300 | 85 項技能與 681 個公開漏洞模式，支援 Burp Suite MCP 的授權紅隊與漏洞研究包。 |
-| 2026-12-23 | 2026-12-23 | [cursor/plugins](https://github.com/cursor/plugins) | 27,000 | Cursor 官方外掛規格與集合倉庫，統一封裝 Skills、Agents、Rules 與 Hooks。 |
+| 2026-12-23 | 2026-12-26 | [cursor/plugins](https://github.com/cursor/plugins) | 27,700 | Cursor 官方外掛規格與集合倉庫，統一封裝 Skills、Agents、Rules 與 Hooks。 |
 | 2026-12-23 | 2026-12-23 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 44,700 | `npx skills` 開放技能套件管理器，支援 75+ 款代理、`skills-lock.json` SHA-256 驗證。 |
 | 2026-12-22 | 2026-12-22 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 20,200 | 開源本機 AI 影片智慧切片桌面應用，提供 MCP Server 與 CLI 共用剪輯管線。 |
 | 2026-12-22 | 2026-12-22 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 30,200 | Google Labs 開源的 `DESIGN.md` 視覺合約規範，含 YAML Tokens、Linter 與 DTCG 匯出。 |
@@ -102,7 +103,7 @@
 | 2026-12-16 | 2026-12-16 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | 31,400 | 上千款 SaaS 預整合工具套件、託管認證與 Tool Router 單一 MCP 端點平台。 |
 | 2026-12-16 | 2026-12-16 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,400 | 跨 14+ 通訊平台部署的開源 AI 助手閘道，支援 MCP、Skills 與安全執行沙盒。 |
 | 2026-12-15 | 2026-12-15 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 233,000 | 不綁定供應商的開源 AI Coding Agent，`build`/`plan` 雙模式與 Rust 原生客戶端。 |
-| 2026-12-15 | 2026-12-15 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 67,500 | 港大開源代理原生個人化學習與研究工作區，採三層記憶架構與多引擎 RAG。 |
+| 2026-12-15 | 2026-12-26 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 69,200 | 港大開源代理原生個人化學習與研究工作區，採三層記憶架構與多引擎 RAG。 |
 | 2026-12-15 | 2026-12-15 | [BeehiveInnovations/pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) | 11,900 | 多模型協作編排 MCP Server，串接 Claude Code、Codex CLI 與 Gemini CLI 團隊運作。 |
 | 2026-12-15 | 2026-12-15 | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 29,000 | Python／TypeScript 雙棲 MCP 標準應用開發框架，含 FastMCP Gateway 與 Apps。 |
 | 2026-12-15 | 2026-12-15 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,300 | 跨 13 種代理的模組化技能庫，收錄 410+ 技能、120+ 代理與零依賴 Python 工具。 |
@@ -158,6 +159,7 @@
 
 | 日期 | 原始收錄數 | 去重新增 | 完整報告 |
 |:---|---:|---:|:---|
+| **2026-12-26** | 3 | 1 | [今日速報 →](./ai-repos-2026-12-26.md) |
 | **2026-12-25** | 51 | 48 | [12 月特輯 →](./ai-repos-2026-12-25.md) |
 | **2026-07-26** | 10 | 0 | [今日速報 →](./ai-repos-2026-07-26.md) |
 | 2026-07-25 | 10 | 0 | [成長故事 →](./ai-repos-2026-07-25.md) |

@@ -36,7 +36,7 @@ source_url: "https://developers.googleblog.com/how-to-securely-connect-internal-
 **三大核心機制與實戰重點**：
 
 - **雙橋私網路由（Two-Bridge Private VPC Routing）**：Bridge 1 由 Google 受管的區域 **Egress Agent Gateway**（Agent-to-Anywhere 模式）透過 **PSC Network Attachment** 連進企業 VPC；Bridge 2 再連往無伺服器的 Cloud Run 前端，可選 **Option A：Subnet Private Google Access（`199.36.153.8/30`）**（標準保留預設路由 VPC）或 **Option B：Global PSC Endpoint for Google APIs（`240.0.0.10`）**（連 `0.0.0.0/0` 都被刪除的隔離 VPC 也能通）。
-- **FQDN 單域名 Private Cloud DNS（Shared VPC 不撞名）**：只針對該 MCP 服務的**完整單一網域名稱（FQDN）**建立 Private Cloud DNS Zone 並與 Agent Gateway 做 DNS Peering，靠最長後綴匹配確保其他數百個 Cloud Run 服務完全不受影響；TLS SNI 與 HTTP `Host` header 仍保留原始服務域名以利精準導流。
+- **FQDN 單域名 Private Cloud DNS（Shared VPC 不撞名）**：只針對該 MCP 服務的**完整單一網域名稱**（FQDN）建立 Private Cloud DNS Zone 並與 Agent Gateway 做 DNS Peering，靠最長後綴匹配確保其他數百個 Cloud Run 服務完全不受影響；TLS SNI 與 HTTP `Host` header 仍保留原始服務域名以利精準導流。
 - **雙標頭身分驗證（Dual-Header Auth）**：每次工具呼叫同時攜帶兩個標頭——基礎設施層 `X-Serverless-Authorization`（Gemini Enterprise 服務代理的 OIDC ID Token，由 Cloud Run IAM 驗簽後剝離）與應用層 `Authorization: Bearer`（終端使用者的 OAuth 2.0 Access Token，原封不動交給 MCP 內的 `OAuth2ValidationMiddleware` 驗證個人權限）。
 - **5 步驟落地流程**：鎖定 Cloud Run `internal-only` + IAM → 建立 VPC / PSC Network Attachment / Egress Agent Gateway → 設定單一 FQDN Private Cloud DNS 與 Peering → 在 Gemini Enterprise 綁定 Gateway 並註冊 OAuth 2.0 與 Actions 模式 → 透過 Cloud Logging 驗證私網工具呼叫與雙重驗證皆通過。
 

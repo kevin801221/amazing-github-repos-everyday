@@ -335,6 +335,6 @@ M5 目前沒有候補，需要另外尋找。
 
 ### Word 彙整檔
 
-[Google_AI_Agent_生態系教材彙整_最新完整版.docx](./Google_AI_Agent_生態系教材彙整_最新完整版.docx) 是**擴充前**的彙整版，不包含這次新增的內容與更正。請以各篇 Markdown 為準。
+[Google_AI_Agent_生態系教材彙整_最新完整版.docx](./Google_AI_Agent_生態系教材彙整_最新完整版.docx) 收錄 24 篇完整內容、架構圖與本頁整理，附目錄，適合列印或離線閱讀。內容同步至 **2026-12-26**；之後若有出入，以各篇 Markdown 為準。
 
 [⬅ 返回 Awesome AI Agent Engineering 首頁](../README.md)
